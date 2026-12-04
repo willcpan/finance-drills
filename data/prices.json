@@ -1,10 +1,10 @@
 {
-  "asOf": "2026-12-03T21:00:01.000Z",
+  "asOf": "2026-12-03T21:04:39.000Z",
   "source": "Yahoo Finance (v8 chart)",
   "quotes": {
     "A": {
       "name": "Agilent Technologies, Inc.",
-      "price": 181.7,
+      "price": 181.73,
       "previousClose": 183.92,
       "monthAgo": {
         "price": 175.46,
@@ -186,7 +186,7 @@
     },
     "ABBV": {
       "name": "AbbVie Inc.",
-      "price": 285.58,
+      "price": 285.6,
       "previousClose": 286.2,
       "monthAgo": {
         "price": 286,
@@ -368,7 +368,7 @@
     },
     "ABT": {
       "name": "Abbott Laboratories",
-      "price": 102.07,
+      "price": 102.11,
       "previousClose": 106.08,
       "monthAgo": {
         "price": 109.4,
@@ -550,7 +550,7 @@
     },
     "ACN": {
       "name": "Accenture plc",
-      "price": 249.59,
+      "price": 249.7,
       "previousClose": 235.43,
       "monthAgo": {
         "price": 254.56,
@@ -632,7 +632,7 @@
           183.4,
           258.2,
           238.4,
-          249.6
+          249.7
         ]
       },
       "splits": [],
@@ -1278,7 +1278,7 @@
     },
     "AFL": {
       "name": "Aflac Incorporated",
-      "price": 123.45,
+      "price": 123.51,
       "previousClose": 124.95,
       "monthAgo": {
         "price": 124.04,
@@ -1360,7 +1360,7 @@
           111.8,
           123.9,
           126.3,
-          123.4
+          123.5
         ]
       },
       "splits": [],
@@ -1369,7 +1369,7 @@
     },
     "AIG": {
       "name": "American International Group, Inc.",
-      "price": 79.55,
+      "price": 79.56,
       "previousClose": 81.48,
       "monthAgo": {
         "price": 80.53,
@@ -1451,7 +1451,7 @@
           74.42,
           81.9,
           81.94,
-          79.54
+          79.56
         ]
       },
       "splits": [],
@@ -1460,7 +1460,7 @@
     },
     "AIZ": {
       "name": "Assurant, Inc.",
-      "price": 312.27,
+      "price": 312.18,
       "previousClose": 315.77,
       "monthAgo": {
         "price": 296.13,
@@ -1542,7 +1542,7 @@
           263.5,
           292.8,
           324,
-          312.3
+          312.2
         ]
       },
       "splits": [],
@@ -1551,7 +1551,7 @@
     },
     "AJG": {
       "name": "Arthur J. Gallagher & Co.",
-      "price": 287.76,
+      "price": 287.73,
       "previousClose": 288.19,
       "monthAgo": {
         "price": 273.45,
@@ -1633,7 +1633,7 @@
           228.1,
           276.1,
           290.2,
-          287.8
+          287.7
         ]
       },
       "splits": [],
@@ -1915,7 +1915,7 @@
     },
     "ALL": {
       "name": "The Allstate Corporation",
-      "price": 262.98,
+      "price": 262.86,
       "previousClose": 265.93,
       "monthAgo": {
         "price": 261.5,
@@ -1997,7 +1997,7 @@
           221.9,
           259.9,
           266,
-          263
+          262.9
         ]
       },
       "splits": [],
@@ -2006,7 +2006,7 @@
     },
     "ALLE": {
       "name": "Allegion plc",
-      "price": 192.75,
+      "price": 192.74,
       "previousClose": 191.78,
       "monthAgo": {
         "price": 189.35,
@@ -2088,7 +2088,7 @@
           153.8,
           186.4,
           191.1,
-          192.8
+          192.7
         ]
       },
       "splits": [],
@@ -2375,7 +2375,7 @@
     },
     "AME": {
       "name": "AMETEK, Inc.",
-      "price": 243,
+      "price": 243.09,
       "previousClose": 242.15,
       "monthAgo": {
         "price": 248.58,
@@ -2457,7 +2457,7 @@
           247.7,
           241.1,
           236.1,
-          243
+          243.1
         ]
       },
       "splits": [],
@@ -2557,7 +2557,7 @@
     },
     "AMP": {
       "name": "Ameriprise Financial, Inc.",
-      "price": 499.03,
+      "price": 499.05,
       "previousClose": 500.37,
       "monthAgo": {
         "price": 504.88,
@@ -2648,7 +2648,7 @@
     },
     "AMT": {
       "name": "American Tower Corporation",
-      "price": 181.83,
+      "price": 181.78,
       "previousClose": 182.89,
       "monthAgo": {
         "price": 187.29,
@@ -2835,7 +2835,7 @@
     },
     "ANET": {
       "name": "Arista Networks, Inc.",
-      "price": 201.12,
+      "price": 201.15,
       "previousClose": 198.88,
       "monthAgo": {
         "price": 169.91,
@@ -2935,7 +2935,7 @@
     },
     "AON": {
       "name": "Aon plc",
-      "price": 334.69,
+      "price": 334.87,
       "previousClose": 340.03,
       "monthAgo": {
         "price": 330.16,
@@ -3017,7 +3017,7 @@
           276.8,
           321.7,
           342.4,
-          334.7
+          334.9
         ]
       },
       "splits": [],
@@ -3208,7 +3208,7 @@
     },
     "APD": {
       "name": "Air Products and Chemicals, Inc.",
-      "price": 323.55,
+      "price": 323.63,
       "previousClose": 320.99,
       "monthAgo": {
         "price": 312.97,
@@ -3290,7 +3290,7 @@
           278.2,
           316.4,
           318.2,
-          323.5
+          323.6
         ]
       },
       "splits": [],
@@ -3299,7 +3299,7 @@
     },
     "APH": {
       "name": "Amphenol Corporation",
-      "price": 82.1,
+      "price": 82.08,
       "previousClose": 81.86,
       "monthAgo": {
         "price": 84.19,
@@ -3381,7 +3381,7 @@
           84.3,
           79.3,
           79.28,
-          82.1
+          82.08
         ]
       },
       "splits": [
@@ -3399,7 +3399,7 @@
     },
     "APO": {
       "name": "Apollo Global Management, Inc.",
-      "price": 124.25,
+      "price": 124.28,
       "previousClose": 122.79,
       "monthAgo": {
         "price": 113.55,
@@ -3581,7 +3581,7 @@
     },
     "APTV": {
       "name": "Aptiv PLC",
-      "price": 38.07,
+      "price": 38.06,
       "previousClose": 37.21,
       "monthAgo": {
         "price": 41.34,
@@ -3672,7 +3672,7 @@
     },
     "ARE": {
       "name": "Alexandria Real Estate Equities, Inc.",
-      "price": 39.36,
+      "price": 39.37,
       "previousClose": 40.15,
       "monthAgo": {
         "price": 42.28,
@@ -3754,7 +3754,7 @@
           47.46,
           40.2,
           43.08,
-          39.36
+          39.37
         ]
       },
       "splits": [],
@@ -3763,7 +3763,7 @@
     },
     "ARES": {
       "name": "Ares Management Corporation",
-      "price": 140.13,
+      "price": 140.14,
       "previousClose": 137.26,
       "monthAgo": {
         "price": 128.93,
@@ -3854,7 +3854,7 @@
     },
     "ATO": {
       "name": "Atmos Energy Corporation",
-      "price": 173.2,
+      "price": 173.21,
       "previousClose": 172.11,
       "monthAgo": {
         "price": 173.77,
@@ -4041,7 +4041,7 @@
     },
     "AVY": {
       "name": "Avery Dennison Corporation",
-      "price": 185.54,
+      "price": 185.55,
       "previousClose": 185.15,
       "monthAgo": {
         "price": 185.38,
@@ -4123,7 +4123,7 @@
           170.7,
           182.2,
           189.4,
-          185.5
+          185.6
         ]
       },
       "splits": [],
@@ -4314,7 +4314,7 @@
     },
     "AXP": {
       "name": "American Express Company",
-      "price": 313.18,
+      "price": 313.06,
       "previousClose": 320.43,
       "monthAgo": {
         "price": 325.5,
@@ -4396,7 +4396,7 @@
           304.1,
           319.1,
           315.9,
-          313.2
+          313.1
         ]
       },
       "splits": [],
@@ -4405,7 +4405,7 @@
     },
     "AZO": {
       "name": "AutoZone, Inc.",
-      "price": 3155.52,
+      "price": 3156.61,
       "previousClose": 3175.13,
       "monthAgo": {
         "price": 3200,
@@ -4487,7 +4487,7 @@
           2830,
           3170,
           3266,
-          3156
+          3157
         ]
       },
       "splits": [],
@@ -4496,7 +4496,7 @@
     },
     "BA": {
       "name": "The Boeing Company",
-      "price": 173.53,
+      "price": 173.57,
       "previousClose": 172.9,
       "monthAgo": {
         "price": 173.31,
@@ -4578,7 +4578,7 @@
           186.1,
           171.6,
           171,
-          173.5
+          173.6
         ]
       },
       "splits": [],
@@ -4678,7 +4678,7 @@
     },
     "BALL": {
       "name": "Ball Corporation",
-      "price": 66.46,
+      "price": 66.45,
       "previousClose": 66.39,
       "monthAgo": {
         "price": 63.21,
@@ -4760,7 +4760,7 @@
           56.03,
           66.47,
           66.09,
-          66.46
+          66.45
         ]
       },
       "splits": [],
@@ -4860,7 +4860,7 @@
     },
     "BBY": {
       "name": "Best Buy Co., Inc.",
-      "price": 104.48,
+      "price": 104.43,
       "previousClose": 103.82,
       "monthAgo": {
         "price": 93.87,
@@ -4942,7 +4942,7 @@
           88.24,
           95.65,
           102.8,
-          104.5
+          104.4
         ]
       },
       "splits": [],
@@ -4951,7 +4951,7 @@
     },
     "BDX": {
       "name": "Becton, Dickinson and Company",
-      "price": 215.13,
+      "price": 215.12,
       "previousClose": 215.85,
       "monthAgo": {
         "price": 198.17,
@@ -5051,7 +5051,7 @@
     },
     "BE": {
       "name": "Bloom Energy Corporation",
-      "price": 227.32,
+      "price": 227.18,
       "previousClose": 225.79,
       "monthAgo": {
         "price": 214.01,
@@ -5133,7 +5133,7 @@
           277,
           203.2,
           192.4,
-          227.3
+          227.2
         ]
       },
       "splits": [],
@@ -5233,7 +5233,7 @@
     },
     "BF-B": {
       "name": "Brown-Forman Corporation",
-      "price": 29.63,
+      "price": 29.61,
       "previousClose": 29.11,
       "monthAgo": {
         "price": 28.95,
@@ -5315,7 +5315,7 @@
           26.2,
           28.71,
           28.31,
-          29.63
+          29.61
         ]
       },
       "splits": [],
@@ -5324,7 +5324,7 @@
     },
     "BG": {
       "name": "Bunge Global SA",
-      "price": 92.64,
+      "price": 92.63,
       "previousClose": 92.74,
       "monthAgo": {
         "price": 94.72,
@@ -5406,7 +5406,7 @@
           106.9,
           96.64,
           89.43,
-          92.64
+          92.63
         ]
       },
       "splits": [],
@@ -5693,7 +5693,7 @@
     },
     "BLK": {
       "name": "BlackRock, Inc.",
-      "price": 1157.05,
+      "price": 1158.36,
       "previousClose": 1167.61,
       "monthAgo": {
         "price": 1161.32,
@@ -5775,7 +5775,7 @@
           1058,
           1148,
           1164,
-          1157
+          1158
         ]
       },
       "splits": [],
@@ -5875,7 +5875,7 @@
     },
     "BNY": {
       "name": "The Bank of New York Mellon Corporation",
-      "price": 147.98,
+      "price": 147.99,
       "previousClose": 150.37,
       "monthAgo": {
         "price": 149.31,
@@ -5966,7 +5966,7 @@
     },
     "BR": {
       "name": "Broadridge Financial Solutions, Inc.",
-      "price": 179.03,
+      "price": 178.93,
       "previousClose": 182.14,
       "monthAgo": {
         "price": 183.76,
@@ -6048,7 +6048,7 @@
           161.1,
           178.8,
           184.7,
-          179
+          178.9
         ]
       },
       "splits": [],
@@ -6057,7 +6057,7 @@
     },
     "BRK-B": {
       "name": "Berkshire Hathaway Inc.",
-      "price": 574.63,
+      "price": 574.46,
       "previousClose": 575.96,
       "monthAgo": {
         "price": 557.07,
@@ -6139,7 +6139,7 @@
           498,
           542.5,
           574.1,
-          574.6
+          574.5
         ]
       },
       "splits": [],
@@ -6239,7 +6239,7 @@
     },
     "BSX": {
       "name": "Boston Scientific Corporation",
-      "price": 44.12,
+      "price": 44.1,
       "previousClose": 44.09,
       "monthAgo": {
         "price": 43.5,
@@ -6321,7 +6321,7 @@
           43.65,
           41.98,
           44.8,
-          44.12
+          44.1
         ]
       },
       "splits": [],
@@ -6421,7 +6421,7 @@
     },
     "BXP": {
       "name": "BXP, Inc.",
-      "price": 63.23,
+      "price": 63.26,
       "previousClose": 63.67,
       "monthAgo": {
         "price": 62.63,
@@ -6503,7 +6503,7 @@
           61.11,
           62.8,
           62.93,
-          63.23
+          63.26
         ]
       },
       "splits": [],
@@ -6512,7 +6512,7 @@
     },
     "C": {
       "name": "Citigroup Inc.",
-      "price": 117.61,
+      "price": 117.62,
       "previousClose": 119.17,
       "monthAgo": {
         "price": 122.71,
@@ -6603,7 +6603,7 @@
     },
     "CAH": {
       "name": "Cardinal Health, Inc.",
-      "price": 268.15,
+      "price": 268.23,
       "previousClose": 268.85,
       "monthAgo": {
         "price": 252.94,
@@ -6876,7 +6876,7 @@
     },
     "CAT": {
       "name": "Caterpillar Inc.",
-      "price": 596.19,
+      "price": 596.11,
       "previousClose": 586.16,
       "monthAgo": {
         "price": 623.94,
@@ -6958,7 +6958,7 @@
           810.8,
           622.8,
           572.3,
-          596.2
+          596.1
         ]
       },
       "splits": [],
@@ -6967,7 +6967,7 @@
     },
     "CB": {
       "name": "Chubb Limited",
-      "price": 373.9,
+      "price": 373.87,
       "previousClose": 376.83,
       "monthAgo": {
         "price": 366.54,
@@ -7058,7 +7058,7 @@
     },
     "CBRE": {
       "name": "CBRE Group, Inc.",
-      "price": 135.31,
+      "price": 135.35,
       "previousClose": 136.06,
       "monthAgo": {
         "price": 135.52,
@@ -7140,7 +7140,7 @@
           128.5,
           128.9,
           137.9,
-          135.3
+          135.4
         ]
       },
       "splits": [],
@@ -7149,7 +7149,7 @@
     },
     "CCI": {
       "name": "Crown Castle Inc.",
-      "price": 82.75,
+      "price": 82.8,
       "previousClose": 83.68,
       "monthAgo": {
         "price": 86.58,
@@ -7231,7 +7231,7 @@
           66.65,
           88.69,
           85.07,
-          82.75
+          82.8
         ]
       },
       "splits": [],
@@ -7240,7 +7240,7 @@
     },
     "CCL": {
       "name": "Carnival Corporation Ltd.",
-      "price": 29.39,
+      "price": 29.4,
       "previousClose": 29.2,
       "monthAgo": {
         "price": 29.2,
@@ -7322,7 +7322,7 @@
           24.54,
           28.83,
           28.64,
-          29.39
+          29.4
         ]
       },
       "splits": [],
@@ -7781,7 +7781,7 @@
     },
     "CHD": {
       "name": "Church & Dwight Co., Inc.",
-      "price": 113.46,
+      "price": 113.48,
       "previousClose": 112.87,
       "monthAgo": {
         "price": 109.16,
@@ -8054,7 +8054,7 @@
     },
     "CI": {
       "name": "The Cigna Group",
-      "price": 269.2,
+      "price": 269.22,
       "previousClose": 269.59,
       "monthAgo": {
         "price": 295.44,
@@ -8141,11 +8141,11 @@
       },
       "splits": [],
       "listed": "1982-03-31",
-      "dividend": 6.19
+      "dividend": 7.75
     },
     "CIEN": {
       "name": "Ciena Corporation",
-      "price": 293.24,
+      "price": 293.4,
       "previousClose": 291.34,
       "monthAgo": {
         "price": 300.08,
@@ -8227,7 +8227,7 @@
           351.8,
           320.7,
           276.4,
-          293.2
+          293.4
         ]
       },
       "splits": [],
@@ -8327,7 +8327,7 @@
     },
     "CL": {
       "name": "Colgate-Palmolive Company",
-      "price": 98.45,
+      "price": 98.46,
       "previousClose": 98.58,
       "monthAgo": {
         "price": 95.62,
@@ -8409,7 +8409,7 @@
           85.32,
           95.29,
           98.7,
-          98.45
+          98.46
         ]
       },
       "splits": [],
@@ -8696,7 +8696,7 @@
     },
     "CMG": {
       "name": "Chipotle Mexican Grill, Inc.",
-      "price": 38.62,
+      "price": 38.6,
       "previousClose": 38.01,
       "monthAgo": {
         "price": 33.26,
@@ -8778,7 +8778,7 @@
           31.95,
           31.89,
           37.22,
-          38.62
+          38.6
         ]
       },
       "splits": [
@@ -8792,7 +8792,7 @@
     },
     "CMI": {
       "name": "Cummins Inc.",
-      "price": 456.59,
+      "price": 456.51,
       "previousClose": 449.22,
       "monthAgo": {
         "price": 500.69,
@@ -8874,7 +8874,7 @@
           516.6,
           500.1,
           435,
-          456.6
+          456.5
         ]
       },
       "splits": [],
@@ -8883,7 +8883,7 @@
     },
     "CMS": {
       "name": "CMS Energy Corporation",
-      "price": 70.86,
+      "price": 70.85,
       "previousClose": 71.06,
       "monthAgo": {
         "price": 70,
@@ -8965,7 +8965,7 @@
           63.08,
           70.1,
           70.83,
-          70.86
+          70.85
         ]
       },
       "splits": [],
@@ -9065,7 +9065,7 @@
     },
     "CNP": {
       "name": "CenterPoint Energy, Inc.",
-      "price": 41.78,
+      "price": 41.79,
       "previousClose": 41.43,
       "monthAgo": {
         "price": 42.53,
@@ -9147,7 +9147,7 @@
           36.8,
           42.44,
           40.27,
-          41.78
+          41.79
         ]
       },
       "splits": [],
@@ -9156,7 +9156,7 @@
     },
     "COF": {
       "name": "Capital One Financial Corporation",
-      "price": 179.49,
+      "price": 179.46,
       "previousClose": 182.88,
       "monthAgo": {
         "price": 208.71,
@@ -9247,7 +9247,7 @@
     },
     "COHR": {
       "name": "Coherent Corp.",
-      "price": 270.13,
+      "price": 270.04,
       "previousClose": 260.64,
       "monthAgo": {
         "price": 207.49,
@@ -9329,7 +9329,7 @@
           287.8,
           210.3,
           242.6,
-          270.1
+          270
         ]
       },
       "splits": [],
@@ -9616,7 +9616,7 @@
     },
     "COR": {
       "name": "Cencora, Inc.",
-      "price": 352.27,
+      "price": 352.2,
       "previousClose": 348.89,
       "monthAgo": {
         "price": 340.5,
@@ -9698,7 +9698,7 @@
           300.3,
           330.8,
           348.9,
-          352.3
+          352.2
         ]
       },
       "splits": [],
@@ -9798,7 +9798,7 @@
     },
     "CPAY": {
       "name": "Corpay, Inc.",
-      "price": 463.5,
+      "price": 463.55,
       "previousClose": 462.97,
       "monthAgo": {
         "price": 406.58,
@@ -10071,7 +10071,7 @@
           96.73,
           100.7,
           97.96,
-          98.29
+          98.3
         ]
       },
       "splits": [],
@@ -10080,7 +10080,7 @@
     },
     "CRH": {
       "name": "CRH plc",
-      "price": 96.45,
+      "price": 96.44,
       "previousClose": 93.86,
       "monthAgo": {
         "price": 93.53,
@@ -10162,7 +10162,7 @@
           82.8,
           90.81,
           96.48,
-          96.45
+          96.44
         ]
       },
       "splits": [],
@@ -10171,7 +10171,7 @@
     },
     "CRL": {
       "name": "Charles River Laboratories International, Inc.",
-      "price": 359.75,
+      "price": 359.54,
       "previousClose": 362.55,
       "monthAgo": {
         "price": 351.87,
@@ -10253,7 +10253,7 @@
           295,
           359.4,
           346.6,
-          359.8
+          359.5
         ]
       },
       "splits": [],
@@ -10262,7 +10262,7 @@
     },
     "CRM": {
       "name": "Salesforce, Inc.",
-      "price": 183.14,
+      "price": 182.88,
       "previousClose": 192.37,
       "monthAgo": {
         "price": 222.2,
@@ -10344,7 +10344,7 @@
           229.6,
           229.2,
           193.6,
-          183.1
+          182.9
         ]
       },
       "splits": [],
@@ -11096,7 +11096,7 @@
     },
     "CVX": {
       "name": "Chevron Corporation",
-      "price": 212.34,
+      "price": 212.33,
       "previousClose": 215.67,
       "monthAgo": {
         "price": 225.27,
@@ -11187,7 +11187,7 @@
     },
     "D": {
       "name": "Dominion Energy, Inc.",
-      "price": 69.84,
+      "price": 69.83,
       "previousClose": 69.94,
       "monthAgo": {
         "price": 66.78,
@@ -11269,7 +11269,7 @@
           60.52,
           66.62,
           68.14,
-          69.84
+          69.83
         ]
       },
       "splits": [],
@@ -11278,7 +11278,7 @@
     },
     "DAL": {
       "name": "Delta Air Lines, Inc.",
-      "price": 83.99,
+      "price": 84,
       "previousClose": 82.71,
       "monthAgo": {
         "price": 83.28,
@@ -11360,7 +11360,7 @@
           83.46,
           80.15,
           83.83,
-          83.99
+          84
         ]
       },
       "splits": [],
@@ -11460,7 +11460,7 @@
     },
     "DD": {
       "name": "DuPont de Nemours, Inc.",
-      "price": 160.33,
+      "price": 160.27,
       "previousClose": 156.81,
       "monthAgo": {
         "price": 153.46,
@@ -11651,7 +11651,7 @@
     },
     "DE": {
       "name": "Deere & Company",
-      "price": 665.78,
+      "price": 665.79,
       "previousClose": 645.51,
       "monthAgo": {
         "price": 665.83,
@@ -11838,7 +11838,7 @@
     },
     "DELL": {
       "name": "Dell Technologies Inc.",
-      "price": 376.09,
+      "price": 376.18,
       "previousClose": 357.15,
       "monthAgo": {
         "price": 408.4,
@@ -11920,7 +11920,7 @@
           538,
           424.3,
           328.4,
-          376.1
+          376.2
         ]
       },
       "splits": [],
@@ -11929,7 +11929,7 @@
     },
     "DG": {
       "name": "Dollar General Corporation",
-      "price": 134.03,
+      "price": 134.02,
       "previousClose": 133.32,
       "monthAgo": {
         "price": 130.52,
@@ -12020,7 +12020,7 @@
     },
     "DGX": {
       "name": "Quest Diagnostics Incorporated",
-      "price": 264.45,
+      "price": 264.55,
       "previousClose": 269.43,
       "monthAgo": {
         "price": 247.06,
@@ -12111,7 +12111,7 @@
     },
     "DHI": {
       "name": "D.R. Horton, Inc.",
-      "price": 147.14,
+      "price": 147.1,
       "previousClose": 147.73,
       "monthAgo": {
         "price": 145.23,
@@ -12202,7 +12202,7 @@
     },
     "DHR": {
       "name": "Danaher Corporation",
-      "price": 228.35,
+      "price": 228.38,
       "previousClose": 228.68,
       "monthAgo": {
         "price": 230.11,
@@ -12298,7 +12298,7 @@
     },
     "DIS": {
       "name": "The Walt Disney Company",
-      "price": 129.93,
+      "price": 129.95,
       "previousClose": 131.35,
       "monthAgo": {
         "price": 114.18,
@@ -12389,7 +12389,7 @@
     },
     "DLR": {
       "name": "Digital Realty Trust, Inc.",
-      "price": 171.26,
+      "price": 171.25,
       "previousClose": 171.26,
       "monthAgo": {
         "price": 180.25,
@@ -12662,7 +12662,7 @@
     },
     "DOV": {
       "name": "Dover Corporation",
-      "price": 211.66,
+      "price": 211.75,
       "previousClose": 212.16,
       "monthAgo": {
         "price": 213.57,
@@ -12744,7 +12744,7 @@
           187.1,
           207.7,
           205.1,
-          211.7
+          211.8
         ]
       },
       "splits": [],
@@ -12753,7 +12753,7 @@
     },
     "DOW": {
       "name": "Dow Inc.",
-      "price": 29.33,
+      "price": 29.34,
       "previousClose": 29.18,
       "monthAgo": {
         "price": 33.79,
@@ -12835,7 +12835,7 @@
           27.54,
           34.7,
           29.91,
-          29.33
+          29.34
         ]
       },
       "splits": [],
@@ -12935,7 +12935,7 @@
     },
     "DRI": {
       "name": "Darden Restaurants, Inc.",
-      "price": 243.95,
+      "price": 243.98,
       "previousClose": 244.79,
       "monthAgo": {
         "price": 219.39,
@@ -13017,7 +13017,7 @@
           193.3,
           220.2,
           244.3,
-          243.9
+          244
         ]
       },
       "splits": [],
@@ -13026,7 +13026,7 @@
     },
     "DTE": {
       "name": "DTE Energy Company",
-      "price": 138.76,
+      "price": 138.73,
       "previousClose": 139.31,
       "monthAgo": {
         "price": 134.26,
@@ -13108,7 +13108,7 @@
           121.8,
           135.5,
           137.4,
-          138.8
+          138.7
         ]
       },
       "splits": [],
@@ -13117,7 +13117,7 @@
     },
     "DUK": {
       "name": "Duke Energy Corporation",
-      "price": 131.36,
+      "price": 131.35,
       "previousClose": 131.31,
       "monthAgo": {
         "price": 126.51,
@@ -13208,7 +13208,7 @@
     },
     "DVA": {
       "name": "DaVita Inc.",
-      "price": 162.69,
+      "price": 162.8,
       "previousClose": 160.52,
       "monthAgo": {
         "price": 182.17,
@@ -13290,7 +13290,7 @@
           174.9,
           187.5,
           165.3,
-          162.7
+          162.8
         ]
       },
       "splits": [],
@@ -13668,7 +13668,7 @@
     },
     "ECL": {
       "name": "Ecolab Inc.",
-      "price": 312.46,
+      "price": 312.3,
       "previousClose": 310.43,
       "monthAgo": {
         "price": 304.68,
@@ -13750,7 +13750,7 @@
           274.6,
           303,
           309.7,
-          312.5
+          312.3
         ]
       },
       "splits": [],
@@ -13759,7 +13759,7 @@
     },
     "ED": {
       "name": "Consolidated Edison, Inc.",
-      "price": 120.44,
+      "price": 120.39,
       "previousClose": 119.38,
       "monthAgo": {
         "price": 116.81,
@@ -13850,7 +13850,7 @@
     },
     "EFX": {
       "name": "Equifax Inc.",
-      "price": 177.11,
+      "price": 177.07,
       "previousClose": 181.09,
       "monthAgo": {
         "price": 187.72,
@@ -13941,7 +13941,7 @@
     },
     "EG": {
       "name": "Everest Group, Ltd.",
-      "price": 417.14,
+      "price": 417.15,
       "previousClose": 427.32,
       "monthAgo": {
         "price": 410.57,
@@ -14032,7 +14032,7 @@
     },
     "EIX": {
       "name": "Edison International",
-      "price": 64.19,
+      "price": 64.2,
       "previousClose": 63.53,
       "monthAgo": {
         "price": 59.62,
@@ -14114,7 +14114,7 @@
           53.73,
           58.79,
           62.79,
-          64.19
+          64.2
         ]
       },
       "splits": [],
@@ -14123,7 +14123,7 @@
     },
     "EL": {
       "name": "The Estée Lauder Companies Inc.",
-      "price": 116.2,
+      "price": 116.13,
       "previousClose": 117.72,
       "monthAgo": {
         "price": 105.39,
@@ -14205,7 +14205,7 @@
           92.77,
           109.2,
           114.9,
-          116.2
+          116.1
         ]
       },
       "splits": [],
@@ -14214,7 +14214,7 @@
     },
     "ELV": {
       "name": "Elevance Health, Inc.",
-      "price": 387.55,
+      "price": 387.47,
       "previousClose": 384.12,
       "monthAgo": {
         "price": 413.75,
@@ -14305,7 +14305,7 @@
     },
     "EME": {
       "name": "EMCOR Group, Inc.",
-      "price": 691.6,
+      "price": 691.78,
       "previousClose": 687,
       "monthAgo": {
         "price": 707.43,
@@ -14387,7 +14387,7 @@
           754.5,
           679.5,
           651.2,
-          691.6
+          691.8
         ]
       },
       "splits": [],
@@ -14396,7 +14396,7 @@
     },
     "EMR": {
       "name": "Emerson Electric Co.",
-      "price": 169.48,
+      "price": 169.5,
       "previousClose": 167.8,
       "monthAgo": {
         "price": 166.39,
@@ -14669,7 +14669,7 @@
     },
     "EQT": {
       "name": "EQT Corporation",
-      "price": 51.38,
+      "price": 51.39,
       "previousClose": 52.81,
       "monthAgo": {
         "price": 54.25,
@@ -14751,7 +14751,7 @@
           48.56,
           55.38,
           51.99,
-          51.38
+          51.39
         ]
       },
       "splits": [],
@@ -14942,7 +14942,7 @@
     },
     "ESS": {
       "name": "Essex Property Trust, Inc.",
-      "price": 274.02,
+      "price": 274.04,
       "previousClose": 272.76,
       "monthAgo": {
         "price": 264.9,
@@ -15033,7 +15033,7 @@
     },
     "ETN": {
       "name": "Eaton Corporation plc",
-      "price": 356.04,
+      "price": 356.01,
       "previousClose": 352.11,
       "monthAgo": {
         "price": 391.7,
@@ -15589,7 +15589,7 @@
     },
     "EXPD": {
       "name": "Expeditors International of Washington, Inc.",
-      "price": 208.02,
+      "price": 207.94,
       "previousClose": 207.4,
       "monthAgo": {
         "price": 204.31,
@@ -15671,7 +15671,7 @@
           184.6,
           198.9,
           199.1,
-          208
+          207.9
         ]
       },
       "splits": [],
@@ -16140,7 +16140,7 @@
     },
     "FCX": {
       "name": "Freeport-McMoRan Inc.",
-      "price": 53.83,
+      "price": 53.82,
       "previousClose": 53.09,
       "monthAgo": {
         "price": 61.77,
@@ -16222,7 +16222,7 @@
           70,
           62.47,
           50.71,
-          53.83
+          53.82
         ]
       },
       "splits": [],
@@ -16231,7 +16231,7 @@
     },
     "FDS": {
       "name": "FactSet Research Systems Inc.",
-      "price": 324.24,
+      "price": 324.19,
       "previousClose": 329.48,
       "monthAgo": {
         "price": 332.59,
@@ -16322,7 +16322,7 @@
     },
     "FDX": {
       "name": "FedEx Corporation",
-      "price": 324.84,
+      "price": 324.91,
       "previousClose": 323.99,
       "monthAgo": {
         "price": 318.02,
@@ -16404,7 +16404,7 @@
           285.1,
           313.3,
           316,
-          324.8
+          324.9
         ]
       },
       "splits": [
@@ -16418,7 +16418,7 @@
     },
     "FDXF": {
       "name": "FedEx Freight Holding Company, Inc.",
-      "price": 133.09,
+      "price": 133.05,
       "previousClose": 131.22,
       "monthAgo": {
         "price": 130.26,
@@ -16446,7 +16446,7 @@
     },
     "FE": {
       "name": "FirstEnergy Corp.",
-      "price": 47.21,
+      "price": 47.19,
       "previousClose": 47.12,
       "monthAgo": {
         "price": 47.19,
@@ -16528,7 +16528,7 @@
           43.33,
           46.91,
           46.97,
-          47.21
+          47.19
         ]
       },
       "splits": [],
@@ -16537,7 +16537,7 @@
     },
     "FERG": {
       "name": "Ferguson Enterprises Inc.",
-      "price": 260.64,
+      "price": 260.63,
       "previousClose": 259.83,
       "monthAgo": {
         "price": 241.99,
@@ -16719,7 +16719,7 @@
     },
     "FICO": {
       "name": "Fair Isaac Corporation",
-      "price": 663.08,
+      "price": 663.2,
       "previousClose": 684.55,
       "monthAgo": {
         "price": 724.38,
@@ -16801,7 +16801,7 @@
           592.5,
           711.2,
           707.2,
-          663.1
+          663.2
         ]
       },
       "splits": [],
@@ -16810,7 +16810,7 @@
     },
     "FIS": {
       "name": "Fidelity National Information Services, Inc.",
-      "price": 26.12,
+      "price": 26.13,
       "previousClose": 26.91,
       "monthAgo": {
         "price": 38.99,
@@ -16892,7 +16892,7 @@
           32.9,
           38.55,
           27.6,
-          26.12
+          26.13
         ]
       },
       "splits": [],
@@ -16992,7 +16992,7 @@
     },
     "FITB": {
       "name": "Fifth Third Bancorp",
-      "price": 49.75,
+      "price": 49.77,
       "previousClose": 50.8,
       "monthAgo": {
         "price": 53.93,
@@ -17074,7 +17074,7 @@
           50.58,
           53.87,
           51.36,
-          49.75
+          49.77
         ]
       },
       "splits": [],
@@ -17083,7 +17083,7 @@
     },
     "FIX": {
       "name": "Comfort Systems USA, Inc.",
-      "price": 1250.51,
+      "price": 1250.67,
       "previousClose": 1243.49,
       "monthAgo": {
         "price": 1285.13,
@@ -17452,7 +17452,7 @@
     },
     "FRT": {
       "name": "Federal Realty Investment Trust",
-      "price": 112.4,
+      "price": 112.38,
       "previousClose": 112.36,
       "monthAgo": {
         "price": 111.64,
@@ -17826,7 +17826,7 @@
     },
     "GD": {
       "name": "General Dynamics Corporation",
-      "price": 374.15,
+      "price": 374.17,
       "previousClose": 371.48,
       "monthAgo": {
         "price": 374.5,
@@ -17908,7 +17908,7 @@
           331.8,
           372.6,
           363.1,
-          374.1
+          374.2
         ]
       },
       "splits": [],
@@ -17917,7 +17917,7 @@
     },
     "GDDY": {
       "name": "GoDaddy Inc.",
-      "price": 98.2,
+      "price": 98.15,
       "previousClose": 103.3,
       "monthAgo": {
         "price": 113.45,
@@ -17999,7 +17999,7 @@
           95.51,
           117.2,
           103.3,
-          98.19
+          98.15
         ]
       },
       "splits": [],
@@ -18008,7 +18008,7 @@
     },
     "GE": {
       "name": "GE Aerospace",
-      "price": 339.46,
+      "price": 339.54,
       "previousClose": 338.16,
       "monthAgo": {
         "price": 320.67,
@@ -18274,7 +18274,7 @@
     },
     "GEV": {
       "name": "GE Vernova Inc.",
-      "price": 841.93,
+      "price": 841.39,
       "previousClose": 819.28,
       "monthAgo": {
         "price": 918.2,
@@ -18322,7 +18322,7 @@
           950.5,
           857.9,
           776.3,
-          841.9
+          841.4
         ]
       },
       "splits": [],
@@ -18513,7 +18513,7 @@
     },
     "GL": {
       "name": "Globe Life Inc.",
-      "price": 153.96,
+      "price": 154.05,
       "previousClose": 152.82,
       "monthAgo": {
         "price": 158.2,
@@ -18595,7 +18595,7 @@
           165.6,
           159.1,
           154.7,
-          154
+          154.1
         ]
       },
       "splits": [],
@@ -18786,7 +18786,7 @@
     },
     "GNRC": {
       "name": "Generac Holdings Inc.",
-      "price": 234.86,
+      "price": 234.77,
       "previousClose": 229.94,
       "monthAgo": {
         "price": 209.28,
@@ -18868,7 +18868,7 @@
           206.9,
           197.9,
           219.5,
-          234.9
+          234.8
         ]
       },
       "splits": [],
@@ -19069,7 +19069,7 @@
     },
     "GPC": {
       "name": "Genuine Parts Company",
-      "price": 122.9,
+      "price": 122.84,
       "previousClose": 122,
       "monthAgo": {
         "price": 124.27,
@@ -19151,7 +19151,7 @@
           125.7,
           120.9,
           122.8,
-          122.9
+          122.8
         ]
       },
       "splits": [],
@@ -19160,7 +19160,7 @@
     },
     "GPN": {
       "name": "Global Payments Inc.",
-      "price": 95.62,
+      "price": 95.59,
       "previousClose": 95.34,
       "monthAgo": {
         "price": 98,
@@ -19242,7 +19242,7 @@
           81.67,
           96.84,
           94.88,
-          95.62
+          95.59
         ]
       },
       "splits": [],
@@ -19251,7 +19251,7 @@
     },
     "GRMN": {
       "name": "Garmin Ltd.",
-      "price": 289.06,
+      "price": 289.22,
       "previousClose": 286.36,
       "monthAgo": {
         "price": 271.44,
@@ -19333,7 +19333,7 @@
           286.8,
           272.7,
           287,
-          289.1
+          289.2
         ]
       },
       "splits": [],
@@ -19342,7 +19342,7 @@
     },
     "GS": {
       "name": "The Goldman Sachs Group, Inc.",
-      "price": 843.05,
+      "price": 842.57,
       "previousClose": 846.95,
       "monthAgo": {
         "price": 896.09,
@@ -19424,7 +19424,7 @@
           900.4,
           894.5,
           830.5,
-          843
+          842.6
         ]
       },
       "splits": [],
@@ -19433,7 +19433,7 @@
     },
     "GWW": {
       "name": "W.W. Grainger, Inc.",
-      "price": 1449.49,
+      "price": 1448.99,
       "previousClose": 1445.07,
       "monthAgo": {
         "price": 1397.98,
@@ -19524,7 +19524,7 @@
     },
     "HAL": {
       "name": "Halliburton Company",
-      "price": 31.59,
+      "price": 31.57,
       "previousClose": 32.26,
       "monthAgo": {
         "price": 34.07,
@@ -19606,7 +19606,7 @@
           31.8,
           36.17,
           32.44,
-          31.59
+          31.57
         ]
       },
       "splits": [],
@@ -19797,7 +19797,7 @@
     },
     "HCA": {
       "name": "HCA Healthcare, Inc.",
-      "price": 461.97,
+      "price": 461.93,
       "previousClose": 456.92,
       "monthAgo": {
         "price": 462.86,
@@ -19879,7 +19879,7 @@
           426.7,
           473.2,
           490.7,
-          462
+          461.9
         ]
       },
       "splits": [],
@@ -19888,7 +19888,7 @@
     },
     "HD": {
       "name": "The Home Depot, Inc.",
-      "price": 354.72,
+      "price": 354.87,
       "previousClose": 356.33,
       "monthAgo": {
         "price": 333.66,
@@ -19970,16 +19970,16 @@
           284.5,
           329.2,
           355.3,
-          354.7
+          354.9
         ]
       },
       "splits": [],
       "listed": "1981-09-22",
-      "dividend": 9.29
+      "dividend": 11.62
     },
     "HIG": {
       "name": "The Hartford Insurance Group, Inc.",
-      "price": 134.16,
+      "price": 134.15,
       "previousClose": 136.62,
       "monthAgo": {
         "price": 134.92,
@@ -20061,7 +20061,7 @@
           122.4,
           132.6,
           137.2,
-          134.2
+          134.1
         ]
       },
       "splits": [],
@@ -20070,7 +20070,7 @@
     },
     "HII": {
       "name": "Huntington Ingalls Industries, Inc.",
-      "price": 311.09,
+      "price": 311.08,
       "previousClose": 306.52,
       "monthAgo": {
         "price": 316.93,
@@ -20470,7 +20470,7 @@
     },
     "HPE": {
       "name": "Hewlett Packard Enterprise Company",
-      "price": 48.02,
+      "price": 48.01,
       "previousClose": 46.13,
       "monthAgo": {
         "price": 53.1,
@@ -20552,7 +20552,7 @@
           63.89,
           55.09,
           44.65,
-          48.02
+          48.01
         ]
       },
       "splits": [],
@@ -20561,7 +20561,7 @@
     },
     "HPQ": {
       "name": "HP Inc.",
-      "price": 31.52,
+      "price": 31.54,
       "previousClose": 31.78,
       "monthAgo": {
         "price": 28.27,
@@ -20643,7 +20643,7 @@
           31.28,
           28.78,
           30.66,
-          31.52
+          31.54
         ]
       },
       "splits": [],
@@ -20925,7 +20925,7 @@
     },
     "HSY": {
       "name": "The Hershey Company",
-      "price": 176.97,
+      "price": 176.96,
       "previousClose": 177.96,
       "monthAgo": {
         "price": 167.54,
@@ -21016,7 +21016,7 @@
     },
     "HUBB": {
       "name": "Hubbell Incorporated",
-      "price": 454.69,
+      "price": 454.92,
       "previousClose": 448.74,
       "monthAgo": {
         "price": 449.27,
@@ -21098,7 +21098,7 @@
           453.6,
           422.4,
           438.2,
-          454.7
+          454.9
         ]
       },
       "splits": [],
@@ -21107,7 +21107,7 @@
     },
     "HUM": {
       "name": "Humana Inc.",
-      "price": 431.63,
+      "price": 431.75,
       "previousClose": 432.21,
       "monthAgo": {
         "price": 417.87,
@@ -21189,7 +21189,7 @@
           381.6,
           414.5,
           413.1,
-          431.6
+          431.8
         ]
       },
       "splits": [],
@@ -21198,7 +21198,7 @@
     },
     "HWM": {
       "name": "Howmet Aerospace Inc.",
-      "price": 231.45,
+      "price": 231.35,
       "previousClose": 227.93,
       "monthAgo": {
         "price": 223.12,
@@ -21385,7 +21385,7 @@
     },
     "IBM": {
       "name": "International Business Machines Corporation",
-      "price": 274.86,
+      "price": 274.67,
       "previousClose": 252.66,
       "monthAgo": {
         "price": 250.04,
@@ -21467,7 +21467,7 @@
           219.9,
           257.8,
           245.2,
-          274.9
+          274.7
         ]
       },
       "splits": [],
@@ -21476,7 +21476,7 @@
     },
     "ICE": {
       "name": "Intercontinental Exchange, Inc.",
-      "price": 176.65,
+      "price": 176.66,
       "previousClose": 179.86,
       "monthAgo": {
         "price": 170.93,
@@ -21558,7 +21558,7 @@
           152,
           168.9,
           178.2,
-          176.6
+          176.7
         ]
       },
       "splits": [],
@@ -21658,7 +21658,7 @@
     },
     "IEX": {
       "name": "IDEX Corporation",
-      "price": 238.86,
+      "price": 238.72,
       "previousClose": 237.75,
       "monthAgo": {
         "price": 237.36,
@@ -21740,7 +21740,7 @@
           228,
           233.8,
           231.7,
-          238.9
+          238.7
         ]
       },
       "splits": [],
@@ -21831,7 +21831,7 @@
           83.48,
           93.02,
           84.66,
-          84.86
+          84.87
         ]
       },
       "splits": [],
@@ -22391,7 +22391,7 @@
     },
     "IQV": {
       "name": "IQVIA Holdings Inc.",
-      "price": 260.62,
+      "price": 260.73,
       "previousClose": 261.15,
       "monthAgo": {
         "price": 262.59,
@@ -22473,7 +22473,7 @@
           268.9,
           267.3,
           254.7,
-          260.6
+          260.7
         ]
       },
       "splits": [],
@@ -22482,7 +22482,7 @@
     },
     "IR": {
       "name": "Ingersoll Rand Inc.",
-      "price": 88.51,
+      "price": 88.47,
       "previousClose": 88.08,
       "monthAgo": {
         "price": 84.56,
@@ -22564,7 +22564,7 @@
           75.11,
           80.05,
           85.66,
-          88.51
+          88.47
         ]
       },
       "splits": [],
@@ -22573,7 +22573,7 @@
     },
     "IRM": {
       "name": "Iron Mountain Incorporated",
-      "price": 106.85,
+      "price": 106.81,
       "previousClose": 107.25,
       "monthAgo": {
         "price": 116.69,
@@ -22755,7 +22755,7 @@
     },
     "IT": {
       "name": "Gartner, Inc.",
-      "price": 185.06,
+      "price": 185,
       "previousClose": 183.4,
       "monthAgo": {
         "price": 204.22,
@@ -22837,7 +22837,7 @@
           186.5,
           228.8,
           184,
-          185.1
+          185
         ]
       },
       "splits": [],
@@ -22846,7 +22846,7 @@
     },
     "ITW": {
       "name": "Illinois Tool Works Inc.",
-      "price": 285.74,
+      "price": 285.65,
       "previousClose": 284.52,
       "monthAgo": {
         "price": 286.64,
@@ -22928,7 +22928,7 @@
           257.3,
           278.5,
           285,
-          285.7
+          285.6
         ]
       },
       "splits": [],
@@ -22937,7 +22937,7 @@
     },
     "IVZ": {
       "name": "Invesco Ltd.",
-      "price": 29.35,
+      "price": 29.36,
       "previousClose": 29.34,
       "monthAgo": {
         "price": 28.26,
@@ -23019,7 +23019,7 @@
           30.16,
           27.76,
           29.27,
-          29.35
+          29.36
         ]
       },
       "splits": [],
@@ -23028,7 +23028,7 @@
     },
     "J": {
       "name": "Jacobs Solutions Inc.",
-      "price": 154.13,
+      "price": 154.18,
       "previousClose": 151.91,
       "monthAgo": {
         "price": 159.85,
@@ -23110,7 +23110,7 @@
           135.3,
           154.6,
           144.7,
-          154.1
+          154.2
         ]
       },
       "splits": [
@@ -23124,7 +23124,7 @@
         }
       ],
       "listed": "1980-03-17",
-      "dividend": 1.08
+      "dividend": 1.44
     },
     "JBHT": {
       "name": "J.B. Hunt Transport Services, Inc.",
@@ -23219,7 +23219,7 @@
     },
     "JBL": {
       "name": "Jabil Inc.",
-      "price": 257.85,
+      "price": 257.75,
       "previousClose": 256.06,
       "monthAgo": {
         "price": 271.7,
@@ -23301,7 +23301,7 @@
           286.9,
           272.7,
           245.9,
-          257.9
+          257.8
         ]
       },
       "splits": [],
@@ -23310,7 +23310,7 @@
     },
     "JCI": {
       "name": "Johnson Controls International plc",
-      "price": 147.67,
+      "price": 147.64,
       "previousClose": 143.73,
       "monthAgo": {
         "price": 149.91,
@@ -23392,7 +23392,7 @@
           148.6,
           149,
           139.8,
-          147.7
+          147.6
         ]
       },
       "splits": [],
@@ -23492,7 +23492,7 @@
     },
     "JNJ": {
       "name": "Johnson & Johnson",
-      "price": 264.3,
+      "price": 264.38,
       "previousClose": 267.53,
       "monthAgo": {
         "price": 266.17,
@@ -23574,7 +23574,7 @@
           264.7,
           273.2,
           271,
-          264.3
+          264.4
         ]
       },
       "splits": [],
@@ -23583,7 +23583,7 @@
     },
     "JPM": {
       "name": "JPMorgan Chase & Co.",
-      "price": 320.95,
+      "price": 320.91,
       "previousClose": 325.1,
       "monthAgo": {
         "price": 337.98,
@@ -23765,7 +23765,7 @@
     },
     "KEY": {
       "name": "KeyCorp",
-      "price": 19.48,
+      "price": 19.47,
       "previousClose": 19.96,
       "monthAgo": {
         "price": 21.23,
@@ -23847,7 +23847,7 @@
           20.07,
           21.12,
           20.34,
-          19.48
+          19.47
         ]
       },
       "splits": [],
@@ -23856,7 +23856,7 @@
     },
     "KEYS": {
       "name": "Keysight Technologies, Inc.",
-      "price": 303.22,
+      "price": 303.03,
       "previousClose": 298.87,
       "monthAgo": {
         "price": 305.11,
@@ -23938,7 +23938,7 @@
           364,
           307.2,
           287.3,
-          303.2
+          303
         ]
       },
       "splits": [],
@@ -24038,7 +24038,7 @@
     },
     "KIM": {
       "name": "Kimco Realty Corporation",
-      "price": 25.39,
+      "price": 25.4,
       "previousClose": 25.38,
       "monthAgo": {
         "price": 24.99,
@@ -24120,7 +24120,7 @@
           22.21,
           24.52,
           25.56,
-          25.39
+          25.4
         ]
       },
       "splits": [],
@@ -24129,7 +24129,7 @@
     },
     "KKR": {
       "name": "KKR & Co. Inc.",
-      "price": 96.75,
+      "price": 96.76,
       "previousClose": 96.16,
       "monthAgo": {
         "price": 95.99,
@@ -24211,7 +24211,7 @@
           91.3,
           94.39,
           96.43,
-          96.75
+          96.76
         ]
       },
       "splits": [],
@@ -24498,7 +24498,7 @@
     },
     "KO": {
       "name": "The Coca-Cola Company",
-      "price": 94.83,
+      "price": 94.85,
       "previousClose": 94.58,
       "monthAgo": {
         "price": 94.8,
@@ -24580,7 +24580,7 @@
           86.08,
           94.08,
           95.94,
-          94.83
+          94.85
         ]
       },
       "splits": [],
@@ -24589,7 +24589,7 @@
     },
     "KR": {
       "name": "The Kroger Co.",
-      "price": 67.76,
+      "price": 67.75,
       "previousClose": 66.94,
       "monthAgo": {
         "price": 66.81,
@@ -24671,7 +24671,7 @@
           58.62,
           66.76,
           67.06,
-          67.76
+          67.75
         ]
       },
       "splits": [],
@@ -24771,7 +24771,7 @@
     },
     "LDOS": {
       "name": "Leidos Holdings, Inc.",
-      "price": 140.85,
+      "price": 140.83,
       "previousClose": 131.98,
       "monthAgo": {
         "price": 134.72,
@@ -24853,7 +24853,7 @@
           121.8,
           143,
           130.8,
-          140.9
+          140.8
         ]
       },
       "splits": [],
@@ -24958,7 +24958,7 @@
     },
     "LH": {
       "name": "Labcorp Holdings Inc.",
-      "price": 376.75,
+      "price": 376.57,
       "previousClose": 381.01,
       "monthAgo": {
         "price": 353.92,
@@ -25040,7 +25040,7 @@
           308.1,
           361.4,
           370.4,
-          376.8
+          376.6
         ]
       },
       "splits": [
@@ -25054,7 +25054,7 @@
     },
     "LHX": {
       "name": "L3Harris Technologies, Inc.",
-      "price": 269.83,
+      "price": 269.82,
       "previousClose": 266.46,
       "monthAgo": {
         "price": 277.67,
@@ -25145,7 +25145,7 @@
     },
     "LII": {
       "name": "Lennox International Inc.",
-      "price": 363.3,
+      "price": 363.15,
       "previousClose": 354.27,
       "monthAgo": {
         "price": 346.49,
@@ -25227,7 +25227,7 @@
           355,
           344.1,
           349.1,
-          363.3
+          363.1
         ]
       },
       "splits": [],
@@ -25323,7 +25323,7 @@
       },
       "splits": [],
       "listed": "1992-06-17",
-      "dividend": 4.8
+      "dividend": 6.4
     },
     "LITE": {
       "name": "Lumentum Holdings Inc.",
@@ -25418,7 +25418,7 @@
     },
     "LLY": {
       "name": "Eli Lilly and Company",
-      "price": 1390.83,
+      "price": 1390.95,
       "previousClose": 1410.55,
       "monthAgo": {
         "price": 1409.38,
@@ -25969,7 +25969,7 @@
     },
     "LUV": {
       "name": "Southwest Airlines Co.",
-      "price": 47.12,
+      "price": 47.13,
       "previousClose": 46.26,
       "monthAgo": {
         "price": 43.45,
@@ -26051,7 +26051,7 @@
           41.64,
           42.43,
           46.51,
-          47.12
+          47.13
         ]
       },
       "splits": [],
@@ -26060,7 +26060,7 @@
     },
     "LVS": {
       "name": "Las Vegas Sands Corp.",
-      "price": 35.6,
+      "price": 35.59,
       "previousClose": 36.38,
       "monthAgo": {
         "price": 38.26,
@@ -26142,7 +26142,7 @@
           37.81,
           36.97,
           38.77,
-          35.6
+          35.59
         ]
       },
       "splits": [],
@@ -26151,7 +26151,7 @@
     },
     "LYB": {
       "name": "LyondellBasell Industries N.V.",
-      "price": 55.09,
+      "price": 55.11,
       "previousClose": 55.7,
       "monthAgo": {
         "price": 66.09,
@@ -26233,7 +26233,7 @@
           57.47,
           68.64,
           57.38,
-          55.09
+          55.11
         ]
       },
       "splits": [],
@@ -26242,7 +26242,7 @@
     },
     "LYV": {
       "name": "Live Nation Entertainment, Inc.",
-      "price": 189.46,
+      "price": 189.4,
       "previousClose": 190.51,
       "monthAgo": {
         "price": 178.87,
@@ -26324,7 +26324,7 @@
           169.3,
           177.9,
           183.8,
-          189.5
+          189.4
         ]
       },
       "splits": [],
@@ -26333,7 +26333,7 @@
     },
     "MA": {
       "name": "Mastercard Incorporated",
-      "price": 666.77,
+      "price": 666.83,
       "previousClose": 672.19,
       "monthAgo": {
         "price": 647.18,
@@ -26424,7 +26424,7 @@
     },
     "MAA": {
       "name": "Mid-America Apartment Communities, Inc.",
-      "price": 117.38,
+      "price": 117.4,
       "previousClose": 117.01,
       "monthAgo": {
         "price": 117.34,
@@ -26606,7 +26606,7 @@
     },
     "MAS": {
       "name": "Masco Corporation",
-      "price": 87.03,
+      "price": 87.01,
       "previousClose": 86.37,
       "monthAgo": {
         "price": 82.18,
@@ -26688,7 +26688,7 @@
           67.4,
           80.64,
           86.38,
-          87.03
+          87.01
         ]
       },
       "splits": [],
@@ -26697,7 +26697,7 @@
     },
     "MCD": {
       "name": "McDonald's Corporation",
-      "price": 281.09,
+      "price": 281,
       "previousClose": 278.6,
       "monthAgo": {
         "price": 263.04,
@@ -26779,7 +26779,7 @@
           230.9,
           258.1,
           278.4,
-          281.1
+          281
         ]
       },
       "splits": [],
@@ -26870,7 +26870,7 @@
           77.77,
           77.34,
           61.94,
-          66.83
+          66.84
         ]
       },
       "splits": [],
@@ -26879,7 +26879,7 @@
     },
     "MCK": {
       "name": "McKesson Corporation",
-      "price": 1054.57,
+      "price": 1054.86,
       "previousClose": 1055.26,
       "monthAgo": {
         "price": 999.62,
@@ -27152,7 +27152,7 @@
     },
     "MDT": {
       "name": "Medtronic plc",
-      "price": 92.95,
+      "price": 92.97,
       "previousClose": 94.56,
       "monthAgo": {
         "price": 98.88,
@@ -27234,7 +27234,7 @@
           86.29,
           96.54,
           94.74,
-          92.95
+          92.97
         ]
       },
       "splits": [],
@@ -27243,7 +27243,7 @@
     },
     "MET": {
       "name": "MetLife, Inc.",
-      "price": 99.49,
+      "price": 99.48,
       "previousClose": 100.92,
       "monthAgo": {
         "price": 100.67,
@@ -27325,7 +27325,7 @@
           94.16,
           100,
           100.9,
-          99.49
+          99.48
         ]
       },
       "splits": [],
@@ -27425,7 +27425,7 @@
     },
     "MGM": {
       "name": "MGM Resorts International",
-      "price": 33.48,
+      "price": 33.46,
       "previousClose": 33.42,
       "monthAgo": {
         "price": 31.02,
@@ -27507,7 +27507,7 @@
           31.05,
           29.96,
           34.74,
-          33.47
+          33.46
         ]
       },
       "splits": [],
@@ -27516,7 +27516,7 @@
     },
     "MKC": {
       "name": "McCormick & Company, Incorporated",
-      "price": 48.36,
+      "price": 48.37,
       "previousClose": 48.06,
       "monthAgo": {
         "price": 47.88,
@@ -27598,7 +27598,7 @@
           46.4,
           47.29,
           48.14,
-          48.35
+          48.37
         ]
       },
       "splits": [],
@@ -27607,7 +27607,7 @@
     },
     "MLM": {
       "name": "Martin Marietta Materials, Inc.",
-      "price": 560.88,
+      "price": 561.14,
       "previousClose": 541.6,
       "monthAgo": {
         "price": 543.77,
@@ -27689,7 +27689,7 @@
           479.8,
           540.4,
           544.1,
-          560.9
+          561.1
         ]
       },
       "splits": [],
@@ -27698,7 +27698,7 @@
     },
     "MMM": {
       "name": "3M Company",
-      "price": 191.04,
+      "price": 190.97,
       "previousClose": 191.92,
       "monthAgo": {
         "price": 177.05,
@@ -27894,7 +27894,7 @@
     },
     "MO": {
       "name": "Altria Group, Inc.",
-      "price": 77.11,
+      "price": 77.13,
       "previousClose": 77.34,
       "monthAgo": {
         "price": 76.94,
@@ -27976,7 +27976,7 @@
           67.34,
           78.03,
           76.43,
-          77.11
+          77.13
         ]
       },
       "splits": [],
@@ -28076,7 +28076,7 @@
     },
     "MPC": {
       "name": "Marathon Petroleum Corporation",
-      "price": 375.54,
+      "price": 375.78,
       "previousClose": 378.74,
       "monthAgo": {
         "price": 427.34,
@@ -28158,7 +28158,7 @@
           395.4,
           444.7,
           371.6,
-          375.5
+          375.8
         ]
       },
       "splits": [],
@@ -28258,7 +28258,7 @@
     },
     "MRK": {
       "name": "Merck & Co., Inc.",
-      "price": 142.73,
+      "price": 142.75,
       "previousClose": 142.72,
       "monthAgo": {
         "price": 144.67,
@@ -28340,7 +28340,7 @@
           145.3,
           149.5,
           142.2,
-          142.7
+          142.8
         ]
       },
       "splits": [],
@@ -28440,7 +28440,7 @@
     },
     "MRSH": {
       "name": "Marsh & McLennan Companies, Inc.",
-      "price": 213.41,
+      "price": 213.47,
       "previousClose": 214.41,
       "monthAgo": {
         "price": 203.63,
@@ -28522,7 +28522,7 @@
           170.7,
           200.6,
           214.8,
-          213.4
+          213.5
         ]
       },
       "splits": [],
@@ -28622,7 +28622,7 @@
     },
     "MS": {
       "name": "Morgan Stanley",
-      "price": 173.71,
+      "price": 173.73,
       "previousClose": 174.79,
       "monthAgo": {
         "price": 186.09,
@@ -28713,7 +28713,7 @@
     },
     "MSCI": {
       "name": "MSCI Inc.",
-      "price": 656.01,
+      "price": 656.21,
       "previousClose": 667.9,
       "monthAgo": {
         "price": 639.78,
@@ -28795,7 +28795,7 @@
           538.7,
           623.4,
           638.2,
-          656
+          656.2
         ]
       },
       "splits": [],
@@ -28895,7 +28895,7 @@
     },
     "MSI": {
       "name": "Motorola Solutions, Inc.",
-      "price": 565.41,
+      "price": 565.67,
       "previousClose": 560.12,
       "monthAgo": {
         "price": 491,
@@ -28977,7 +28977,7 @@
           446,
           491.5,
           546.8,
-          565.4
+          565.7
         ]
       },
       "splits": [],
@@ -28986,7 +28986,7 @@
     },
     "MTB": {
       "name": "M&T Bank Corporation",
-      "price": 208.25,
+      "price": 208.37,
       "previousClose": 211.74,
       "monthAgo": {
         "price": 222.07,
@@ -29068,7 +29068,7 @@
           217.6,
           220.7,
           214.1,
-          208.3
+          208.4
         ]
       },
       "splits": [],
@@ -29077,7 +29077,7 @@
     },
     "MTD": {
       "name": "Mettler-Toledo International Inc.",
-      "price": 1697.05,
+      "price": 1697.7,
       "previousClose": 1692.98,
       "monthAgo": {
         "price": 1698.04,
@@ -29159,7 +29159,7 @@
           1511,
           1675,
           1703,
-          1697
+          1698
         ]
       },
       "splits": [],
@@ -29259,7 +29259,7 @@
     },
     "NCLH": {
       "name": "Norwegian Cruise Line Holdings Ltd.",
-      "price": 19.15,
+      "price": 19.14,
       "previousClose": 19.15,
       "monthAgo": {
         "price": 17.42,
@@ -29341,7 +29341,7 @@
           14.66,
           17.57,
           17.52,
-          19.15
+          19.14
         ]
       },
       "splits": [],
@@ -29537,7 +29537,7 @@
     },
     "NEE": {
       "name": "NextEra Energy, Inc.",
-      "price": 87.47,
+      "price": 87.44,
       "previousClose": 87.47,
       "monthAgo": {
         "price": 84.33,
@@ -29619,7 +29619,7 @@
           75.74,
           83.71,
           85,
-          87.47
+          87.44
         ]
       },
       "splits": [],
@@ -29628,7 +29628,7 @@
     },
     "NEM": {
       "name": "Newmont Corporation",
-      "price": 110.86,
+      "price": 110.84,
       "previousClose": 108.26,
       "monthAgo": {
         "price": 107.47,
@@ -29710,7 +29710,7 @@
           115.3,
           106.6,
           105.6,
-          110.9
+          110.8
         ]
       },
       "splits": [],
@@ -29906,7 +29906,7 @@
     },
     "NKE": {
       "name": "NIKE, Inc.",
-      "price": 36.05,
+      "price": 36.07,
       "previousClose": 35.46,
       "monthAgo": {
         "price": 38.48,
@@ -29988,7 +29988,7 @@
           35.4,
           38.67,
           36.27,
-          36.05
+          36.07
         ]
       },
       "splits": [],
@@ -29997,7 +29997,7 @@
     },
     "NOC": {
       "name": "Northrop Grumman Corporation",
-      "price": 585.79,
+      "price": 585.63,
       "previousClose": 565.61,
       "monthAgo": {
         "price": 550.3,
@@ -30079,7 +30079,7 @@
           483.5,
           557.5,
           558.6,
-          585.8
+          585.6
         ]
       },
       "splits": [],
@@ -30088,7 +30088,7 @@
     },
     "NOW": {
       "name": "ServiceNow, Inc.",
-      "price": 87.74,
+      "price": 87.75,
       "previousClose": 90.04,
       "monthAgo": {
         "price": 109.16,
@@ -30170,7 +30170,7 @@
           134,
           105.1,
           90.68,
-          87.74
+          87.75
         ]
       },
       "splits": [
@@ -30184,7 +30184,7 @@
     },
     "NRG": {
       "name": "NRG Energy, Inc.",
-      "price": 102.85,
+      "price": 102.9,
       "previousClose": 101.78,
       "monthAgo": {
         "price": 96.26,
@@ -30266,7 +30266,7 @@
           95.65,
           96.06,
           96.1,
-          102.8
+          102.9
         ]
       },
       "splits": [],
@@ -30275,7 +30275,7 @@
     },
     "NSC": {
       "name": "Norfolk Southern Corporation",
-      "price": 338.05,
+      "price": 338.2,
       "previousClose": 338.26,
       "monthAgo": {
         "price": 340.95,
@@ -30357,7 +30357,7 @@
           309,
           342.6,
           326.9,
-          338
+          338.2
         ]
       },
       "splits": [],
@@ -30548,7 +30548,7 @@
     },
     "NUE": {
       "name": "Nucor Corporation",
-      "price": 262.88,
+      "price": 262.9,
       "previousClose": 258.73,
       "monthAgo": {
         "price": 273.53,
@@ -30735,7 +30735,7 @@
     },
     "NVR": {
       "name": "NVR, Inc.",
-      "price": 5647.34,
+      "price": 5646.67,
       "previousClose": 5714.29,
       "monthAgo": {
         "price": 6024.72,
@@ -31099,7 +31099,7 @@
     },
     "O": {
       "name": "Realty Income Corporation",
-      "price": 59.61,
+      "price": 59.6,
       "previousClose": 59.34,
       "monthAgo": {
         "price": 57.5,
@@ -31291,7 +31291,7 @@
     },
     "OKE": {
       "name": "ONEOK, Inc.",
-      "price": 90.64,
+      "price": 90.63,
       "previousClose": 91.35,
       "monthAgo": {
         "price": 91.94,
@@ -31373,7 +31373,7 @@
           85.27,
           97.07,
           87.9,
-          90.64
+          90.63
         ]
       },
       "splits": [],
@@ -31655,7 +31655,7 @@
     },
     "ORCL": {
       "name": "Oracle Corporation",
-      "price": 107.68,
+      "price": 107.69,
       "previousClose": 107.19,
       "monthAgo": {
         "price": 126.19,
@@ -31933,7 +31933,7 @@
     },
     "OXY": {
       "name": "Occidental Petroleum Corporation",
-      "price": 55.01,
+      "price": 55,
       "previousClose": 56.08,
       "monthAgo": {
         "price": 60.43,
@@ -32015,7 +32015,7 @@
           55.32,
           64,
           55.13,
-          55.01
+          55
         ]
       },
       "splits": [],
@@ -32024,7 +32024,7 @@
     },
     "P": {
       "name": "Everpure, Inc.",
-      "price": 119.4,
+      "price": 119.32,
       "previousClose": 111.62,
       "monthAgo": {
         "price": 117.65,
@@ -32106,7 +32106,7 @@
           130.8,
           127,
           106.2,
-          119.4
+          119.3
         ]
       },
       "splits": [],
@@ -32493,7 +32493,7 @@
     },
     "PEG": {
       "name": "Public Service Enterprise Group Incorporated",
-      "price": 76.81,
+      "price": 76.8,
       "previousClose": 76.56,
       "monthAgo": {
         "price": 72.81,
@@ -32575,7 +32575,7 @@
           67.34,
           74.29,
           74.64,
-          76.81
+          76.8
         ]
       },
       "splits": [],
@@ -32675,7 +32675,7 @@
     },
     "PFE": {
       "name": "Pfizer Inc.",
-      "price": 28.31,
+      "price": 28.32,
       "previousClose": 28.61,
       "monthAgo": {
         "price": 30,
@@ -32757,7 +32757,7 @@
           28.52,
           30.52,
           28.59,
-          28.31
+          28.32
         ]
       },
       "splits": [],
@@ -32857,7 +32857,7 @@
     },
     "PG": {
       "name": "The Procter & Gamble Company",
-      "price": 175.14,
+      "price": 175.15,
       "previousClose": 174.32,
       "monthAgo": {
         "price": 162.06,
@@ -32948,7 +32948,7 @@
     },
     "PGR": {
       "name": "The Progressive Corporation",
-      "price": 228.31,
+      "price": 228.37,
       "previousClose": 229.37,
       "monthAgo": {
         "price": 229.11,
@@ -33030,7 +33030,7 @@
           207.3,
           231.3,
           231.7,
-          228.3
+          228.4
         ]
       },
       "splits": [],
@@ -33039,7 +33039,7 @@
     },
     "PH": {
       "name": "Parker-Hannifin Corporation",
-      "price": 960.67,
+      "price": 960.65,
       "previousClose": 955.17,
       "monthAgo": {
         "price": 944.99,
@@ -33130,7 +33130,7 @@
     },
     "PHM": {
       "name": "PulteGroup, Inc.",
-      "price": 127.04,
+      "price": 126.98,
       "previousClose": 126.98,
       "monthAgo": {
         "price": 126.88,
@@ -33221,7 +33221,7 @@
     },
     "PKG": {
       "name": "Packaging Corporation of America",
-      "price": 245.91,
+      "price": 245.87,
       "previousClose": 243.09,
       "monthAgo": {
         "price": 254.95,
@@ -33312,7 +33312,7 @@
     },
     "PLD": {
       "name": "Prologis, Inc.",
-      "price": 127.95,
+      "price": 127.94,
       "previousClose": 127.99,
       "monthAgo": {
         "price": 129.08,
@@ -33494,7 +33494,7 @@
     },
     "PM": {
       "name": "Philip Morris International Inc.",
-      "price": 188.08,
+      "price": 188.05,
       "previousClose": 185.55,
       "monthAgo": {
         "price": 208.03,
@@ -33585,7 +33585,7 @@
     },
     "PNC": {
       "name": "The PNC Financial Services Group, Inc.",
-      "price": 214.36,
+      "price": 214.38,
       "previousClose": 219.56,
       "monthAgo": {
         "price": 229.41,
@@ -33949,7 +33949,7 @@
     },
     "PPG": {
       "name": "PPG Industries, Inc.",
-      "price": 124.47,
+      "price": 124.41,
       "previousClose": 123.7,
       "monthAgo": {
         "price": 121.24,
@@ -34031,7 +34031,7 @@
           104.3,
           119.5,
           124.2,
-          124.5
+          124.4
         ]
       },
       "splits": [],
@@ -34131,7 +34131,7 @@
     },
     "PRU": {
       "name": "Prudential Financial, Inc.",
-      "price": 119.39,
+      "price": 119.37,
       "previousClose": 120.98,
       "monthAgo": {
         "price": 118.81,
@@ -34222,7 +34222,7 @@
     },
     "PSA": {
       "name": "Public Storage",
-      "price": 334.91,
+      "price": 334.96,
       "previousClose": 333.96,
       "monthAgo": {
         "price": 333.39,
@@ -34304,7 +34304,7 @@
           282.8,
           324.8,
           333.1,
-          334.9
+          335
         ]
       },
       "splits": [],
@@ -34313,7 +34313,7 @@
     },
     "PSX": {
       "name": "Phillips 66",
-      "price": 251.26,
+      "price": 251.23,
       "previousClose": 252.79,
       "monthAgo": {
         "price": 271.94,
@@ -34395,7 +34395,7 @@
           255.3,
           282.8,
           245.9,
-          251.3
+          251.2
         ]
       },
       "splits": [],
@@ -34495,7 +34495,7 @@
     },
     "PWR": {
       "name": "Quanta Services, Inc.",
-      "price": 679.85,
+      "price": 680.28,
       "previousClose": 679.75,
       "monthAgo": {
         "price": 657,
@@ -34577,7 +34577,7 @@
           642.5,
           620.7,
           596.3,
-          679.8
+          680.3
         ]
       },
       "splits": [],
@@ -34802,11 +34802,11 @@
       },
       "splits": [],
       "listed": "1991-12-13",
-      "dividend": 3.62
+      "dividend": 4.54
     },
     "RCL": {
       "name": "Royal Caribbean Cruises Ltd.",
-      "price": 333.17,
+      "price": 333.1,
       "previousClose": 330.65,
       "monthAgo": {
         "price": 313.17,
@@ -34888,7 +34888,7 @@
           265.9,
           307.2,
           320.9,
-          333.2
+          333.1
         ]
       },
       "splits": [],
@@ -34897,7 +34897,7 @@
     },
     "RDDT": {
       "name": "Reddit, Inc.",
-      "price": 97.59,
+      "price": 97.57,
       "previousClose": 97.18,
       "monthAgo": {
         "price": 96.15,
@@ -34945,7 +34945,7 @@
           142.4,
           91.73,
           95.6,
-          97.58
+          97.57
         ]
       },
       "splits": [],
@@ -35227,7 +35227,7 @@
     },
     "RJF": {
       "name": "Raymond James Financial, Inc.",
-      "price": 162.07,
+      "price": 162.1,
       "previousClose": 161.15,
       "monthAgo": {
         "price": 161.67,
@@ -35318,7 +35318,7 @@
     },
     "RL": {
       "name": "Ralph Lauren Corporation",
-      "price": 404.77,
+      "price": 404.56,
       "previousClose": 408.98,
       "monthAgo": {
         "price": 394.4,
@@ -35400,7 +35400,7 @@
           355.1,
           392.9,
           401.7,
-          404.8
+          404.6
         ]
       },
       "splits": [],
@@ -35409,7 +35409,7 @@
     },
     "RMD": {
       "name": "ResMed Inc.",
-      "price": 235.01,
+      "price": 235,
       "previousClose": 236.41,
       "monthAgo": {
         "price": 227.08,
@@ -35500,7 +35500,7 @@
     },
     "ROK": {
       "name": "Rockwell Automation, Inc.",
-      "price": 406.91,
+      "price": 406.93,
       "previousClose": 400.58,
       "monthAgo": {
         "price": 446.38,
@@ -35591,7 +35591,7 @@
     },
     "ROL": {
       "name": "Rollins, Inc.",
-      "price": 36.87,
+      "price": 36.86,
       "previousClose": 37.91,
       "monthAgo": {
         "price": 37.35,
@@ -35673,7 +35673,7 @@
           30.12,
           34.66,
           37.49,
-          36.87
+          36.86
         ]
       },
       "splits": [],
@@ -35864,7 +35864,7 @@
     },
     "RSG": {
       "name": "Republic Services, Inc.",
-      "price": 247.24,
+      "price": 247.2,
       "previousClose": 248.78,
       "monthAgo": {
         "price": 242.87,
@@ -35955,7 +35955,7 @@
     },
     "RTX": {
       "name": "RTX Corporation",
-      "price": 205.42,
+      "price": 205.49,
       "previousClose": 203.76,
       "monthAgo": {
         "price": 203.82,
@@ -36037,7 +36037,7 @@
           185.6,
           199.8,
           199,
-          205.4
+          205.5
         ]
       },
       "splits": [],
@@ -36046,7 +36046,7 @@
     },
     "RVTY": {
       "name": "Revvity, Inc.",
-      "price": 155.85,
+      "price": 155.86,
       "previousClose": 156.67,
       "monthAgo": {
         "price": 163.48,
@@ -36319,7 +36319,7 @@
     },
     "SCHW": {
       "name": "The Charles Schwab Corporation",
-      "price": 90.51,
+      "price": 90.53,
       "previousClose": 92.36,
       "monthAgo": {
         "price": 89.28,
@@ -36401,7 +36401,7 @@
           97.74,
           88.05,
           93.82,
-          90.51
+          90.53
         ]
       },
       "splits": [],
@@ -36674,7 +36674,7 @@
           10.33,
           7.95,
           6.54,
-          6.375
+          6.38
         ]
       },
       "splits": [],
@@ -36870,7 +36870,7 @@
     },
     "SNA": {
       "name": "Snap-on Incorporated",
-      "price": 357.71,
+      "price": 357.72,
       "previousClose": 355.49,
       "monthAgo": {
         "price": 362.04,
@@ -36962,7 +36962,7 @@
     "SNDK": {
       "name": "Sandisk Corporation",
       "price": 101.12,
-      "previousClose": 94.39,
+      "previousClose": 90.07,
       "monthAgo": {
         "price": 140.82,
         "date": "2026-11-03"
@@ -36997,7 +36997,7 @@
           195.8,
           217.5,
           143.9,
-          94.39,
+          89.83,
           101.1
         ]
       },
@@ -37103,7 +37103,7 @@
     },
     "SO": {
       "name": "The Southern Company",
-      "price": 96.12,
+      "price": 96.15,
       "previousClose": 95.89,
       "monthAgo": {
         "price": 93.75,
@@ -37185,7 +37185,7 @@
           82.89,
           93.71,
           94.4,
-          96.12
+          96.15
         ]
       },
       "splits": [],
@@ -37194,7 +37194,7 @@
     },
     "SOLV": {
       "name": "Solventum Corporation",
-      "price": 85.52,
+      "price": 85.5,
       "previousClose": 84.76,
       "monthAgo": {
         "price": 84.76,
@@ -37242,7 +37242,7 @@
           88.15,
           81.33,
           86.05,
-          85.52
+          85.5
         ]
       },
       "splits": [],
@@ -37251,7 +37251,7 @@
     },
     "SPG": {
       "name": "Simon Property Group, Inc.",
-      "price": 230.56,
+      "price": 230.54,
       "previousClose": 230.68,
       "monthAgo": {
         "price": 222.08,
@@ -37333,7 +37333,7 @@
           200.8,
           217.8,
           233.2,
-          230.6
+          230.5
         ]
       },
       "splits": [],
@@ -37342,7 +37342,7 @@
     },
     "SPGI": {
       "name": "S&P Global Inc.",
-      "price": 460.91,
+      "price": 461.07,
       "previousClose": 468,
       "monthAgo": {
         "price": 466.03,
@@ -37424,7 +37424,7 @@
           394.5,
           466.5,
           462,
-          460.9
+          461.1
         ]
       },
       "splits": [
@@ -37438,7 +37438,7 @@
     },
     "SRE": {
       "name": "Sempra",
-      "price": 81.8,
+      "price": 81.81,
       "previousClose": 80.56,
       "monthAgo": {
         "price": 85.36,
@@ -37520,7 +37520,7 @@
           77.96,
           86.06,
           78.86,
-          81.8
+          81.81
         ]
       },
       "splits": [
@@ -37534,7 +37534,7 @@
     },
     "STE": {
       "name": "STERIS plc",
-      "price": 255.95,
+      "price": 255.99,
       "previousClose": 258.55,
       "monthAgo": {
         "price": 231.35,
@@ -37616,7 +37616,7 @@
           210,
           227.1,
           258,
-          255.9
+          256
         ]
       },
       "splits": [],
@@ -37716,7 +37716,7 @@
     },
     "STT": {
       "name": "State Street Corporation",
-      "price": 164.25,
+      "price": 164.24,
       "previousClose": 166.4,
       "monthAgo": {
         "price": 169.71,
@@ -37798,7 +37798,7 @@
           174.6,
           169.8,
           163.8,
-          164.3
+          164.2
         ]
       },
       "splits": [],
@@ -37898,7 +37898,7 @@
     },
     "STZ": {
       "name": "Constellation Brands, Inc.",
-      "price": 144.64,
+      "price": 144.61,
       "previousClose": 143.89,
       "monthAgo": {
         "price": 138.13,
@@ -37989,7 +37989,7 @@
     },
     "SW": {
       "name": "Smurfit Westrock Plc",
-      "price": 42.16,
+      "price": 42.15,
       "previousClose": 41.2,
       "monthAgo": {
         "price": 43.42,
@@ -38071,7 +38071,7 @@
           44.1,
           43.09,
           43.24,
-          42.16
+          42.15
         ]
       },
       "splits": [],
@@ -38080,7 +38080,7 @@
     },
     "SWK": {
       "name": "Stanley Black & Decker, Inc.",
-      "price": 109.34,
+      "price": 109.36,
       "previousClose": 111.86,
       "monthAgo": {
         "price": 104.62,
@@ -38162,7 +38162,7 @@
           88.59,
           103.4,
           110.1,
-          109.3
+          109.4
         ]
       },
       "splits": [],
@@ -38262,7 +38262,7 @@
     },
     "SYF": {
       "name": "Synchrony Financial",
-      "price": 66.54,
+      "price": 66.55,
       "previousClose": 67.27,
       "monthAgo": {
         "price": 75.18,
@@ -38344,7 +38344,7 @@
           70.97,
           75.35,
           68.2,
-          66.54
+          66.55
         ]
       },
       "splits": [],
@@ -38353,7 +38353,7 @@
     },
     "SYK": {
       "name": "Stryker Corporation",
-      "price": 313.54,
+      "price": 313.65,
       "previousClose": 315.97,
       "monthAgo": {
         "price": 310.55,
@@ -38435,7 +38435,7 @@
           275.4,
           291.9,
           326.8,
-          313.5
+          313.6
         ]
       },
       "splits": [],
@@ -38444,7 +38444,7 @@
     },
     "SYY": {
       "name": "Sysco Corporation",
-      "price": 82.15,
+      "price": 82.16,
       "previousClose": 81.74,
       "monthAgo": {
         "price": 74.11,
@@ -38526,7 +38526,7 @@
           77.96,
           82.9,
           81.38,
-          82.15
+          82.16
         ]
       },
       "splits": [],
@@ -38535,7 +38535,7 @@
     },
     "T": {
       "name": "AT&T Inc.",
-      "price": 22.88,
+      "price": 22.89,
       "previousClose": 23.05,
       "monthAgo": {
         "price": 21.39,
@@ -38617,7 +38617,7 @@
           24.4,
           21.41,
           23.1,
-          22.88
+          22.89
         ]
       },
       "splits": [
@@ -38631,7 +38631,7 @@
     },
     "TDG": {
       "name": "TransDigm Group Incorporated",
-      "price": 1218.31,
+      "price": 1219.12,
       "previousClose": 1203.28,
       "monthAgo": {
         "price": 1208.04,
@@ -38713,7 +38713,7 @@
           1083,
           1147,
           1185,
-          1218
+          1219
         ]
       },
       "splits": [],
@@ -38722,7 +38722,7 @@
     },
     "TDY": {
       "name": "Teledyne Technologies Incorporated",
-      "price": 683.99,
+      "price": 683.78,
       "previousClose": 668.75,
       "monthAgo": {
         "price": 663.63,
@@ -38804,112 +38804,16 @@
           606.8,
           658.2,
           648.8,
-          684
+          683.8
         ]
       },
       "splits": [],
       "listed": "1999-11-23",
       "dividend": 0
     },
-    "TECH": {
-      "name": "Bio-Techne Corporation",
-      "price": 72.99,
-      "previousClose": 72.88,
-      "monthAgo": {
-        "price": 72.66,
-        "date": "2026-10-30"
-      },
-      "yearAgo": {
-        "price": 63.76,
-        "date": "2025-12-01"
-      },
-      "threeYearsAgo": {
-        "price": 64.57,
-        "date": "2023-12-01"
-      },
-      "fiveYearsAgo": {
-        "price": 115.49,
-        "date": "2021-12-01"
-      },
-      "monthly": {
-        "start": "2021-11",
-        "closes": [
-          118,
-          129.3,
-          94.1,
-          104.9,
-          108.3,
-          94.92,
-          92.43,
-          86.66,
-          96.32,
-          82.95,
-          71,
-          74.07,
-          84.99,
-          82.88,
-          79.66,
-          72.64,
-          74.19,
-          79.88,
-          81.79,
-          81.63,
-          83.4,
-          78.4,
-          68.07,
-          54.63,
-          62.9,
-          77.16,
-          70.32,
-          73.57,
-          70.39,
-          63.21,
-          77.19,
-          71.65,
-          81.59,
-          73.99,
-          79.93,
-          73.75,
-          75.36,
-          72.03,
-          73.55,
-          61.75,
-          58.63,
-          50.35,
-          48.4,
-          51.45,
-          54.73,
-          54.63,
-          55.63,
-          62.57,
-          64.51,
-          58.81,
-          64.09,
-          59,
-          52.26,
-          55.32,
-          51.68,
-          70.65,
-          72.09,
-          72.31,
-          72.47,
-          72.66,
-          72.88,
-          72.99
-        ]
-      },
-      "splits": [
-        {
-          "date": "2022-11-30",
-          "ratio": 4
-        }
-      ],
-      "listed": "1989-02-09",
-      "dividend": 0.32
-    },
     "TEL": {
       "name": "TE Connectivity plc",
-      "price": 216.46,
+      "price": 216.41,
       "previousClose": 212.98,
       "monthAgo": {
         "price": 219.77,
@@ -38991,7 +38895,7 @@
           211.1,
           213,
           214.7,
-          216.5
+          216.4
         ]
       },
       "splits": [],
@@ -39091,7 +38995,7 @@
     },
     "TFC": {
       "name": "Truist Financial Corporation",
-      "price": 46.39,
+      "price": 46.4,
       "previousClose": 47.28,
       "monthAgo": {
         "price": 49.41,
@@ -39173,7 +39077,7 @@
           46.3,
           48.79,
           47.85,
-          46.38
+          46.4
         ]
       },
       "splits": [],
@@ -39182,7 +39086,7 @@
     },
     "TGT": {
       "name": "Target Corporation",
-      "price": 175.92,
+      "price": 175.95,
       "previousClose": 176.26,
       "monthAgo": {
         "price": 154.4,
@@ -39273,7 +39177,7 @@
     },
     "TJX": {
       "name": "The TJX Companies, Inc.",
-      "price": 137.59,
+      "price": 137.53,
       "previousClose": 136.62,
       "monthAgo": {
         "price": 137.63,
@@ -39355,7 +39259,7 @@
           132.3,
           140.3,
           138.8,
-          137.6
+          137.5
         ]
       },
       "splits": [],
@@ -39364,7 +39268,7 @@
     },
     "TKO": {
       "name": "TKO Group Holdings, Inc.",
-      "price": 203.85,
+      "price": 203.96,
       "previousClose": 203.78,
       "monthAgo": {
         "price": 187.2,
@@ -39446,7 +39350,7 @@
           179.7,
           180.7,
           197.6,
-          203.9
+          204
         ]
       },
       "splits": [],
@@ -39455,7 +39359,7 @@
     },
     "TMO": {
       "name": "Thermo Fisher Scientific Inc.",
-      "price": 694.79,
+      "price": 694.51,
       "previousClose": 702.5,
       "monthAgo": {
         "price": 698.34,
@@ -39537,7 +39441,7 @@
           675,
           697,
           687.9,
-          694.8
+          694.5
         ]
       },
       "splits": [],
@@ -39637,7 +39541,7 @@
     },
     "TPL": {
       "name": "Texas Pacific Land Corporation",
-      "price": 273.81,
+      "price": 273.84,
       "previousClose": 274.2,
       "monthAgo": {
         "price": 332,
@@ -39737,7 +39641,7 @@
     },
     "TPR": {
       "name": "Tapestry, Inc.",
-      "price": 131.92,
+      "price": 131.94,
       "previousClose": 131.63,
       "monthAgo": {
         "price": 121.02,
@@ -39828,7 +39732,7 @@
     },
     "TRGP": {
       "name": "Targa Resources Corp.",
-      "price": 303.11,
+      "price": 303.1,
       "previousClose": 307.45,
       "monthAgo": {
         "price": 298.56,
@@ -40101,7 +40005,7 @@
     },
     "TRV": {
       "name": "The Travelers Companies, Inc.",
-      "price": 402.26,
+      "price": 402.18,
       "previousClose": 408.04,
       "monthAgo": {
         "price": 395.41,
@@ -40183,7 +40087,7 @@
           356.5,
           396.2,
           403.6,
-          402.3
+          402.2
         ]
       },
       "splits": [],
@@ -40384,7 +40288,7 @@
     },
     "TSN": {
       "name": "Tyson Foods, Inc.",
-      "price": 62.69,
+      "price": 62.68,
       "previousClose": 62.87,
       "monthAgo": {
         "price": 56.96,
@@ -40466,7 +40370,7 @@
           50.53,
           57.04,
           62.8,
-          62.69
+          62.68
         ]
       },
       "splits": [],
@@ -40475,7 +40379,7 @@
     },
     "TT": {
       "name": "Trane Technologies plc",
-      "price": 433.33,
+      "price": 433.52,
       "previousClose": 428.31,
       "monthAgo": {
         "price": 417.44,
@@ -40557,7 +40461,7 @@
           452,
           410,
           412.9,
-          433.3
+          433.5
         ]
       },
       "splits": [],
@@ -40657,7 +40561,7 @@
     },
     "TWLO": {
       "name": "Twilio Inc.",
-      "price": 192.22,
+      "price": 192.28,
       "previousClose": 194.1,
       "monthAgo": {
         "price": 213.77,
@@ -40739,7 +40643,7 @@
           292.5,
           205,
           187.5,
-          192.2
+          192.3
         ]
       },
       "splits": [],
@@ -40839,7 +40743,7 @@
     },
     "TXT": {
       "name": "Textron Inc.",
-      "price": 83.68,
+      "price": 83.67,
       "previousClose": 83.26,
       "monthAgo": {
         "price": 87.75,
@@ -40921,7 +40825,7 @@
           76.2,
           85.7,
           83.13,
-          83.68
+          83.67
         ]
       },
       "splits": [],
@@ -40930,7 +40834,7 @@
     },
     "TYL": {
       "name": "Tyler Technologies, Inc.",
-      "price": 418.2,
+      "price": 418,
       "previousClose": 420.85,
       "monthAgo": {
         "price": 404.24,
@@ -41012,7 +40916,7 @@
           318.6,
           394.3,
           415.2,
-          418.2
+          418
         ]
       },
       "splits": [],
@@ -41112,7 +41016,7 @@
     },
     "UBER": {
       "name": "Uber Technologies, Inc.",
-      "price": 65.35,
+      "price": 65.34,
       "previousClose": 66.13,
       "monthAgo": {
         "price": 66.6,
@@ -41194,7 +41098,7 @@
           68.51,
           65.25,
           65.84,
-          65.35
+          65.34
         ]
       },
       "splits": [],
@@ -41203,7 +41107,7 @@
     },
     "UDR": {
       "name": "UDR, Inc.",
-      "price": 37.05,
+      "price": 37.07,
       "previousClose": 36.68,
       "monthAgo": {
         "price": 35.93,
@@ -41285,7 +41189,7 @@
           33.55,
           35.52,
           36.23,
-          37.05
+          37.07
         ]
       },
       "splits": [],
@@ -41476,7 +41380,7 @@
     },
     "UNH": {
       "name": "UnitedHealth Group Incorporated",
-      "price": 363.01,
+      "price": 362.97,
       "previousClose": 359.25,
       "monthAgo": {
         "price": 404.44,
@@ -41567,7 +41471,7 @@
     },
     "UNP": {
       "name": "Union Pacific Corporation",
-      "price": 301.85,
+      "price": 301.96,
       "previousClose": 303.54,
       "monthAgo": {
         "price": 303.43,
@@ -41649,7 +41553,7 @@
           272.1,
           304,
           299.1,
-          301.9
+          302
         ]
       },
       "splits": [],
@@ -41658,7 +41562,7 @@
     },
     "UPS": {
       "name": "United Parcel Service, Inc.",
-      "price": 119.1,
+      "price": 119.13,
       "previousClose": 117.76,
       "monthAgo": {
         "price": 109.17,
@@ -41749,7 +41653,7 @@
     },
     "URI": {
       "name": "United Rentals, Inc.",
-      "price": 1169.15,
+      "price": 1169,
       "previousClose": 1125.6,
       "monthAgo": {
         "price": 1175.17,
@@ -41931,7 +41835,7 @@
     },
     "V": {
       "name": "Visa Inc.",
-      "price": 430.14,
+      "price": 430.33,
       "previousClose": 433.11,
       "monthAgo": {
         "price": 420.42,
@@ -42013,7 +41917,7 @@
           359.3,
           413.6,
           428.8,
-          430.1
+          430.3
         ]
       },
       "splits": [],
@@ -42022,7 +41926,7 @@
     },
     "VEEV": {
       "name": "Veeva Systems Inc.",
-      "price": 267.31,
+      "price": 267.48,
       "previousClose": 272.2,
       "monthAgo": {
         "price": 303.21,
@@ -42104,7 +42008,7 @@
           285.5,
           313,
           264.9,
-          267.3
+          267.5
         ]
       },
       "splits": [],
@@ -42113,7 +42017,7 @@
     },
     "VICI": {
       "name": "VICI Properties Inc.",
-      "price": 24.44,
+      "price": 24.43,
       "previousClose": 24.51,
       "monthAgo": {
         "price": 24.42,
@@ -42195,7 +42099,7 @@
           22.97,
           24.46,
           24.59,
-          24.44
+          24.43
         ]
       },
       "splits": [],
@@ -42204,7 +42108,7 @@
     },
     "VLO": {
       "name": "Valero Energy Corporation",
-      "price": 356.87,
+      "price": 356.86,
       "previousClose": 356.72,
       "monthAgo": {
         "price": 387.65,
@@ -42295,7 +42199,7 @@
     },
     "VLTO": {
       "name": "Veralto Corporation",
-      "price": 119.78,
+      "price": 119.74,
       "previousClose": 120.05,
       "monthAgo": {
         "price": 116.32,
@@ -42351,7 +42255,7 @@
           94.32,
           111.1,
           119.1,
-          119.8
+          119.7
         ]
       },
       "splits": [],
@@ -42360,7 +42264,7 @@
     },
     "VMC": {
       "name": "Vulcan Materials Company",
-      "price": 290.12,
+      "price": 290.05,
       "previousClose": 286.55,
       "monthAgo": {
         "price": 284.6,
@@ -42442,7 +42346,7 @@
           244.6,
           281.3,
           290.9,
-          290.1
+          290
         ]
       },
       "splits": [],
@@ -42450,7 +42354,7 @@
       "dividend": 2.08
     },
     "VMRK": {
-      "name": "AvalonBay Communities, Inc.",
+      "name": "Vivmark Residential",
       "price": 65.44,
       "previousClose": 65.14,
       "monthAgo": {
@@ -42724,7 +42628,7 @@
     },
     "VRT": {
       "name": "Vertiv Holdings Co",
-      "price": 205.58,
+      "price": 205.54,
       "previousClose": 202.97,
       "monthAgo": {
         "price": 235.97,
@@ -42806,7 +42710,7 @@
           241.3,
           232.5,
           187.7,
-          205.6
+          205.5
         ]
       },
       "splits": [],
@@ -42906,7 +42810,7 @@
     },
     "VST": {
       "name": "Vistra Corp.",
-      "price": 133.76,
+      "price": 133.72,
       "previousClose": 134.14,
       "monthAgo": {
         "price": 139.59,
@@ -42988,7 +42892,7 @@
           138.4,
           138.4,
           126.9,
-          133.8
+          133.7
         ]
       },
       "splits": [],
@@ -42997,7 +42901,7 @@
     },
     "VTR": {
       "name": "Ventas, Inc.",
-      "price": 88.87,
+      "price": 88.89,
       "previousClose": 88.29,
       "monthAgo": {
         "price": 87.04,
@@ -43079,7 +42983,7 @@
           85.02,
           84.8,
           87.56,
-          88.87
+          88.89
         ]
       },
       "splits": [],
@@ -43179,7 +43083,7 @@
     },
     "VYLR": {
       "name": "Vylor Inc.",
-      "price": 71.51,
+      "price": 71.52,
       "previousClose": 70.24,
       "monthAgo": {
         "price": 71.95,
@@ -43193,7 +43097,7 @@
         "closes": [
           72.4,
           67.58,
-          71.51
+          71.52
         ]
       },
       "splits": [],
@@ -43202,7 +43106,7 @@
     },
     "VZ": {
       "name": "Verizon Communications Inc.",
-      "price": 47.42,
+      "price": 47.43,
       "previousClose": 47.82,
       "monthAgo": {
         "price": 45.24,
@@ -43284,7 +43188,7 @@
           45.87,
           44.73,
           47.25,
-          47.42
+          47.43
         ]
       },
       "splits": [],
@@ -43293,7 +43197,7 @@
     },
     "WAB": {
       "name": "Westinghouse Air Brake Technologies Corporation",
-      "price": 301.95,
+      "price": 301.96,
       "previousClose": 299.33,
       "monthAgo": {
         "price": 291.78,
@@ -43384,7 +43288,7 @@
     },
     "WAT": {
       "name": "Waters Corporation",
-      "price": 484.28,
+      "price": 484.15,
       "previousClose": 480.6,
       "monthAgo": {
         "price": 459.9,
@@ -43466,7 +43370,7 @@
           439.4,
           462.7,
           470.9,
-          484.3
+          484.1
         ]
       },
       "splits": [],
@@ -43662,7 +43566,7 @@
     },
     "WEC": {
       "name": "WEC Energy Group, Inc.",
-      "price": 119.35,
+      "price": 119.33,
       "previousClose": 118.75,
       "monthAgo": {
         "price": 115.4,
@@ -43753,7 +43657,7 @@
     },
     "WELL": {
       "name": "Welltower Inc.",
-      "price": 250.51,
+      "price": 250.74,
       "previousClose": 245.24,
       "monthAgo": {
         "price": 241.17,
@@ -43835,7 +43739,7 @@
           230.2,
           234.6,
           245.4,
-          250.5
+          250.7
         ]
       },
       "splits": [],
@@ -43844,7 +43748,7 @@
     },
     "WFC": {
       "name": "Wells Fargo & Company",
-      "price": 81.01,
+      "price": 81.06,
       "previousClose": 81.86,
       "monthAgo": {
         "price": 85.53,
@@ -43926,7 +43830,7 @@
           80.05,
           83.4,
           81.39,
-          81.01
+          81.06
         ]
       },
       "splits": [],
@@ -43935,7 +43839,7 @@
     },
     "WM": {
       "name": "Waste Management, Inc.",
-      "price": 242.08,
+      "price": 242.12,
       "previousClose": 244.45,
       "monthAgo": {
         "price": 234.67,
@@ -44213,7 +44117,7 @@
     },
     "WRB": {
       "name": "W. R. Berkley Corporation",
-      "price": 76.62,
+      "price": 76.63,
       "previousClose": 77.34,
       "monthAgo": {
         "price": 75.12,
@@ -44295,7 +44199,7 @@
           67.54,
           73.86,
           77.75,
-          76.62
+          76.63
         ]
       },
       "splits": [
@@ -44313,7 +44217,7 @@
     },
     "WSM": {
       "name": "Williams-Sonoma, Inc.",
-      "price": 192.88,
+      "price": 192.95,
       "previousClose": 192.01,
       "monthAgo": {
         "price": 253.7,
@@ -44409,7 +44313,7 @@
     },
     "WST": {
       "name": "West Pharmaceutical Services, Inc.",
-      "price": 365.83,
+      "price": 365.77,
       "previousClose": 364.53,
       "monthAgo": {
         "price": 406.99,
@@ -44591,7 +44495,7 @@
     },
     "WY": {
       "name": "Weyerhaeuser Company",
-      "price": 20.73,
+      "price": 20.77,
       "previousClose": 20.61,
       "monthAgo": {
         "price": 20.59,
@@ -44673,7 +44577,7 @@
           19.05,
           20.35,
           20.81,
-          20.73
+          20.77
         ]
       },
       "splits": [],
@@ -44864,7 +44768,7 @@
     },
     "XOM": {
       "name": "ExxonMobil Holdings Corporation",
-      "price": 161.36,
+      "price": 161.37,
       "previousClose": 163.06,
       "monthAgo": {
         "price": 177.46,
@@ -44955,7 +44859,7 @@
     },
     "XYL": {
       "name": "Xylem Inc.",
-      "price": 100.1,
+      "price": 100.12,
       "previousClose": 98.14,
       "monthAgo": {
         "price": 96.27,
@@ -45046,7 +44950,7 @@
     },
     "XYZ": {
       "name": "Block, Inc.",
-      "price": 78.11,
+      "price": 78.12,
       "previousClose": 79.81,
       "monthAgo": {
         "price": 76,
@@ -45128,7 +45032,7 @@
           73.53,
           76.22,
           77.04,
-          78.11
+          78.12
         ]
       },
       "splits": [],
@@ -45137,7 +45041,7 @@
     },
     "YUM": {
       "name": "Yum! Brands, Inc.",
-      "price": 166.9,
+      "price": 166.93,
       "previousClose": 165.17,
       "monthAgo": {
         "price": 157.01,
@@ -45228,7 +45132,7 @@
     },
     "ZBH": {
       "name": "Zimmer Biomet Holdings, Inc.",
-      "price": 106.06,
+      "price": 106.09,
       "previousClose": 105.72,
       "monthAgo": {
         "price": 97.06,
@@ -45415,7 +45319,7 @@
     },
     "ZTS": {
       "name": "Zoetis Inc.",
-      "price": 78.6,
+      "price": 78.59,
       "previousClose": 78,
       "monthAgo": {
         "price": 82.99,
@@ -45497,7 +45401,7 @@
           69.83,
           79.72,
           81.35,
-          78.6
+          78.59
         ]
       },
       "splits": [],

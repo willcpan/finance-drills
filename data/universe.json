@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-03T21:10:59.744Z",
+  "asOf": "2026-12-04T10:49:39.994Z",
   "index": "S&P 500",
   "sources": {
     "constituents": "Wikipedia: List of S&P 500 companies",
@@ -56988,7 +56988,7 @@
           "date": "2026-10-03"
         }
       },
-      "netIncome": 474,
+      "netIncome": 822,
       "netIncomeFiscalYear": "CY2025",
       "intangibleAmortization": 239,
       "eps": 1.33,
@@ -58407,8 +58407,8 @@
       "balanceSheet": {
         "debt": null,
         "cash": {
-          "millions": 158.5,
-          "date": "2026-08-01"
+          "millions": 238.8,
+          "date": "2026-10-31"
         }
       },
       "netIncome": 1153,
@@ -58509,8 +58509,8 @@
       },
       "shareCounts": {
         "cover": {
-          "millions": 42.76,
-          "date": "2026-08-24"
+          "millions": 41.99,
+          "date": "2026-11-30"
         },
         "diluted": {
           "millions": 44.99,
