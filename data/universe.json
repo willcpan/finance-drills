@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-05T03:03:59.962Z",
+  "asOf": "2026-12-08T07:17:09.105Z",
   "index": "S&P 500",
   "sources": {
     "constituents": "Wikipedia: List of S&P 500 companies",
@@ -1798,138 +1798,6 @@
         "headquarters": "Columbus, Ohio",
         "founded": "1906",
         "description": "American Electric Power Company, Inc. is an American domestic electric utility company in the United States. It is one of the largest electric utility companies in the country, with more than five million customers in 11 states."
-      }
-    },
-    {
-      "ticker": "AES",
-      "name": "AES Corporation",
-      "sector": "Utilities",
-      "cik": 874761,
-      "revenue": 12233,
-      "operatingProfit": null,
-      "pretaxIncome": 75,
-      "incomeTax": -181,
-      "balanceSheet": {
-        "debt": null,
-        "cash": {
-          "millions": 1972,
-          "date": "2026-09-30"
-        }
-      },
-      "netIncome": 910,
-      "netIncomeFiscalYear": "CY2025",
-      "intangibleAmortization": 94,
-      "eps": 1.26,
-      "ttmEps": {
-        "value": 2.49,
-        "end": "2026-09-30",
-        "annual": {
-          "value": 1.26,
-          "start": "2025-01-01",
-          "end": "2025-12-31",
-          "filed": "2026-03-02"
-        },
-        "ytd": {
-          "value": 2.04,
-          "start": "2026-01-01",
-          "end": "2026-09-30",
-          "filed": "2026-11-03"
-        },
-        "priorYtd": {
-          "value": 0.81,
-          "start": "2025-01-01",
-          "end": "2025-09-30",
-          "filed": "2026-11-03"
-        },
-        "concept": "EarningsPerShareDiluted"
-      },
-      "prior": {
-        "revenue": 12278,
-        "eps": 2.36,
-        "revenueFiscalYear": "CY2024",
-        "epsFiscalYear": "CY2024"
-      },
-      "fiscalYear": "CY2025",
-      "history": {
-        "revenue": [
-          {
-            "period": "CY2025",
-            "value": 12233
-          },
-          {
-            "period": "CY2024",
-            "value": 12278
-          },
-          {
-            "period": "CY2023",
-            "value": 12668
-          },
-          {
-            "period": "CY2022",
-            "value": 12617
-          },
-          {
-            "period": "CY2021",
-            "value": 11141
-          },
-          {
-            "period": "CY2020",
-            "value": 9660
-          },
-          {
-            "period": "CY2019",
-            "value": 10189
-          }
-        ],
-        "eps": [
-          {
-            "period": "CY2025",
-            "value": 1.26
-          },
-          {
-            "period": "CY2024",
-            "value": 2.36
-          },
-          {
-            "period": "CY2023",
-            "value": 0.35
-          },
-          {
-            "period": "CY2022",
-            "value": -0.82
-          },
-          {
-            "period": "CY2021",
-            "value": -0.61
-          },
-          {
-            "period": "CY2020",
-            "value": 0.07
-          },
-          {
-            "period": "CY2019",
-            "value": 0.45
-          }
-        ]
-      },
-      "shareCounts": {
-        "cover": {
-          "millions": 713.56,
-          "date": "2026-10-30"
-        },
-        "diluted": {
-          "millions": 714,
-          "period": "CY2025"
-        },
-        "multiClass": false
-      },
-      "profile": {
-        "exchange": "NYSE",
-        "wikiTitle": "AES Corporation",
-        "subIndustry": "Independent Power Producers & Energy Traders",
-        "headquarters": "Arlington, Virginia",
-        "founded": "1981",
-        "description": "The AES Corporation is an American utility and power generation company. It owns and operates power plants, which it uses to generate and sell electricity to end users and intermediaries like utilities and industrial facilities."
       }
     },
     {
@@ -23371,29 +23239,7 @@
       "netIncomeFiscalYear": "CY2025",
       "intangibleAmortization": 186,
       "eps": 9.32,
-      "ttmEps": {
-        "value": 9.88,
-        "end": "2025-10-31",
-        "annual": {
-          "value": 9.32,
-          "start": "2024-08-01",
-          "end": "2025-07-31",
-          "filed": "2025-09-26"
-        },
-        "ytd": {
-          "value": 2.9,
-          "start": "2025-08-01",
-          "end": "2025-10-31",
-          "filed": "2025-12-09"
-        },
-        "priorYtd": {
-          "value": 2.34,
-          "start": "2024-08-01",
-          "end": "2024-10-31",
-          "filed": "2025-12-09"
-        },
-        "concept": "EarningsPerShareDiluted"
-      },
+      "ttmEps": null,
       "prior": {
         "revenue": 29635,
         "eps": 8.53,
@@ -49958,6 +49804,114 @@
       }
     },
     {
+      "ticker": "RKT",
+      "name": "Rocket Companies",
+      "sector": "Financials",
+      "cik": 1805284,
+      "revenue": 6695,
+      "operatingProfit": null,
+      "pretaxIncome": -214,
+      "incomeTax": 20,
+      "balanceSheet": {
+        "debt": {
+          "millions": 10716,
+          "date": "2026-09-30"
+        },
+        "cash": {
+          "millions": 2699,
+          "date": "2026-09-30"
+        }
+      },
+      "netIncome": -68,
+      "netIncomeFiscalYear": "CY2025",
+      "intangibleAmortization": 186,
+      "eps": -0.05,
+      "ttmEps": {
+        "value": 0.55,
+        "end": "2026-09-30",
+        "annual": {
+          "value": -0.05,
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "filed": "2026-03-02"
+        },
+        "ytd": {
+          "value": 0.43,
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "filed": "2026-10-30"
+        },
+        "priorYtd": {
+          "value": -0.17,
+          "start": "2025-01-01",
+          "end": "2025-09-30",
+          "filed": "2026-10-30"
+        },
+        "concept": "EarningsPerShareDiluted"
+      },
+      "prior": {
+        "revenue": 5101,
+        "eps": 0.21,
+        "revenueFiscalYear": "CY2024",
+        "epsFiscalYear": "CY2024"
+      },
+      "fiscalYear": "CY2025",
+      "history": {
+        "revenue": [
+          {
+            "period": "CY2025",
+            "value": 6695
+          },
+          {
+            "period": "CY2024",
+            "value": 5101
+          },
+          {
+            "period": "CY2023",
+            "value": 3799
+          },
+          {
+            "period": "CY2022",
+            "value": 5838.5
+          },
+          {
+            "period": "CY2021",
+            "value": 12914.5
+          },
+          {
+            "period": "CY2020",
+            "value": 15650.1
+          },
+          {
+            "period": "CY2019",
+            "value": 5069.1
+          }
+        ],
+        "eps": [
+          {
+            "period": "CY2025",
+            "value": -0.05
+          }
+        ]
+      },
+      "shareCounts": {
+        "cover": null,
+        "diluted": {
+          "millions": 1322.36,
+          "period": "CY2025"
+        },
+        "multiClass": false
+      },
+      "profile": {
+        "exchange": "NYSE",
+        "wikiTitle": "Rocket Companies",
+        "subIndustry": "Commercial & Residential Mortgage Finance",
+        "headquarters": "Detroit, Michigan",
+        "founded": "1985",
+        "description": "Rocket Companies, Inc., is an American fintech and homeownership services company. Founded by Dan Gilbert and based in Downtown Detroit, Michigan, the company is one of the largest mortgage lenders in the United States through its flagship subsidiary Rocket Mortgage."
+      }
+    },
+    {
       "ticker": "RL",
       "name": "Ralph Lauren Corporation",
       "sector": "Consumer Discretionary",
@@ -52103,6 +52057,125 @@
         "headquarters": "San Jose, California",
         "founded": "1993",
         "description": "Super Micro Computer, Inc., doing business as Supermicro, is an American information technology company based in San Jose, California. The company is one of the largest producers of high-performance and high-efficiency servers, while also providing server management software, and storage systems for various markets, including enterprise data centers, cloud computing, artificial intelligence, 5G, and edge computing."
+      }
+    },
+    {
+      "ticker": "SN",
+      "name": "SharkNinja",
+      "sector": "Consumer Discretionary",
+      "cik": 1957132,
+      "revenue": 6399.2,
+      "operatingProfit": 920.3,
+      "pretaxIncome": 900.3,
+      "incomeTax": 198.9,
+      "balanceSheet": {
+        "debt": {
+          "millions": 706.6,
+          "date": "2026-09-30"
+        },
+        "cash": {
+          "millions": 487.8,
+          "date": "2026-09-30"
+        }
+      },
+      "netIncome": 701.4,
+      "netIncomeFiscalYear": "CY2025",
+      "intangibleAmortization": 24.4,
+      "eps": 4.94,
+      "ttmEps": {
+        "value": 5.96,
+        "end": "2026-09-30",
+        "annual": {
+          "value": 4.94,
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "filed": "2026-03-02"
+        },
+        "ytd": {
+          "value": 4.16,
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "filed": "2026-11-04"
+        },
+        "priorYtd": {
+          "value": 3.14,
+          "start": "2025-01-01",
+          "end": "2025-09-30",
+          "filed": "2026-11-04"
+        },
+        "concept": "EarningsPerShareDiluted"
+      },
+      "prior": {
+        "revenue": 5528.6,
+        "eps": 3.11,
+        "revenueFiscalYear": "CY2024",
+        "epsFiscalYear": "CY2024"
+      },
+      "fiscalYear": "CY2025",
+      "history": {
+        "revenue": [
+          {
+            "period": "CY2025",
+            "value": 6399.2
+          },
+          {
+            "period": "CY2024",
+            "value": 5528.6
+          },
+          {
+            "period": "CY2023",
+            "value": 4253.7
+          },
+          {
+            "period": "CY2022",
+            "value": 3717.4
+          },
+          {
+            "period": "CY2021",
+            "value": 3727
+          }
+        ],
+        "eps": [
+          {
+            "period": "CY2025",
+            "value": 4.94
+          },
+          {
+            "period": "CY2024",
+            "value": 3.11
+          },
+          {
+            "period": "CY2023",
+            "value": 1.2
+          },
+          {
+            "period": "CY2022",
+            "value": 1.67
+          },
+          {
+            "period": "CY2021",
+            "value": 2.38
+          }
+        ]
+      },
+      "shareCounts": {
+        "cover": {
+          "millions": 140.91,
+          "date": "2026-10-29"
+        },
+        "diluted": {
+          "millions": 142.09,
+          "period": "CY2025"
+        },
+        "multiClass": false
+      },
+      "profile": {
+        "exchange": "NYSE",
+        "wikiTitle": "SharkNinja",
+        "subIndustry": "Household Appliances",
+        "headquarters": "Needham, Massachusetts",
+        "founded": "1994",
+        "description": "SharkNinja, Inc. is an American product design and technology company based in Needham, Massachusetts. It was founded in 1994 by Mark Rosenzweig and led by CEO Mark Barrocas, who joined the company in 2008 as president."
       }
     },
     {
@@ -54810,130 +54883,6 @@
         "headquarters": "Thousand Oaks, California",
         "founded": "1960",
         "description": "Teledyne Technologies Incorporated is an American industrial conglomerate. It was founded in 1960, as Teledyne, Inc. by Henry Singleton and George Kozmetsky."
-      }
-    },
-    {
-      "ticker": "TECH",
-      "name": "Bio-Techne",
-      "sector": "Health Care",
-      "cik": 842023,
-      "revenue": 1219.6,
-      "operatingProfit": 102.3,
-      "pretaxIncome": 98.5,
-      "incomeTax": 25.1,
-      "balanceSheet": {
-        "debt": null,
-        "cash": {
-          "millions": 350,
-          "date": "2026-09-30"
-        }
-      },
-      "netIncome": 73.4,
-      "netIncomeFiscalYear": "CY2025",
-      "intangibleAmortization": 76,
-      "eps": 0.46,
-      "ttmEps": {
-        "value": 1.1,
-        "end": "2026-09-30",
-        "annual": {
-          "value": 1.16,
-          "start": "2025-07-01",
-          "end": "2026-06-30",
-          "filed": "2026-08-24"
-        },
-        "ytd": {
-          "value": 0.18,
-          "start": "2026-07-01",
-          "end": "2026-09-30",
-          "filed": "2026-11-06"
-        },
-        "priorYtd": {
-          "value": 0.24,
-          "start": "2025-07-01",
-          "end": "2025-09-30",
-          "filed": "2026-11-06"
-        },
-        "concept": "EarningsPerShareDiluted"
-      },
-      "prior": {
-        "revenue": 1159.1,
-        "eps": 1.05,
-        "revenueFiscalYear": "CY2024",
-        "epsFiscalYear": "CY2024"
-      },
-      "fiscalYear": "CY2025",
-      "history": {
-        "revenue": [
-          {
-            "period": "CY2025",
-            "value": 1219.6
-          },
-          {
-            "period": "CY2024",
-            "value": 1159.1
-          },
-          {
-            "period": "CY2023",
-            "value": 1136.7
-          },
-          {
-            "period": "CY2022",
-            "value": 1105.6
-          },
-          {
-            "period": "CY2021",
-            "value": 931
-          },
-          {
-            "period": "CY2020",
-            "value": 738.7
-          },
-          {
-            "period": "CY2019",
-            "value": 714
-          }
-        ],
-        "eps": [
-          {
-            "period": "CY2025",
-            "value": 0.46
-          },
-          {
-            "period": "CY2024",
-            "value": 1.05
-          },
-          {
-            "period": "CY2023",
-            "value": 1.76
-          },
-          {
-            "period": "CY2022",
-            "value": 1.66
-          },
-          {
-            "period": "CY2021",
-            "value": 0.87
-          }
-        ]
-      },
-      "shareCounts": {
-        "cover": {
-          "millions": 157.06,
-          "date": "2026-10-09"
-        },
-        "diluted": {
-          "millions": 159.72,
-          "period": "CY2025"
-        },
-        "multiClass": false
-      },
-      "profile": {
-        "exchange": "NASDAQ",
-        "wikiTitle": "Bio-Techne",
-        "subIndustry": "Life Sciences Tools & Services",
-        "headquarters": "Minneapolis, Minnesota",
-        "founded": "1976",
-        "description": "Bio-Techne Corporation is an American life sciences company that develops, manufactures and sells life science reagents, instruments and services for the research, diagnostic, and bioprocessing markets."
       }
     },
     {
