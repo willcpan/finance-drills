@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-17T01:56:28.078Z",
+  "asOf": "2026-12-18T00:58:50.139Z",
   "index": "S&P 500",
   "sources": {
     "constituents": "Wikipedia: List of S&P 500 companies",
@@ -762,25 +762,35 @@
       "balanceSheet": {
         "debt": null,
         "cash": {
-          "millions": 12831.5,
-          "date": "2026-08-31"
+          "millions": 7388.8,
+          "date": "2026-11-30"
         }
       },
-      "netIncome": 7678.4,
+      "netIncome": 7832.4,
       "netIncomeFiscalYear": "CY2025",
       "intangibleAmortization": 745.9,
       "eps": 12.15,
       "ttmEps": {
-        "value": 13.56,
-        "end": "2026-08-31",
+        "value": 14.08,
+        "end": "2026-11-30",
         "annual": {
           "value": 13.56,
           "start": "2025-09-01",
           "end": "2026-08-31",
           "filed": "2026-10-16"
         },
-        "ytd": null,
-        "priorYtd": null,
+        "ytd": {
+          "value": 4.06,
+          "start": "2026-09-01",
+          "end": "2026-11-30",
+          "filed": "2026-12-17"
+        },
+        "priorYtd": {
+          "value": 3.54,
+          "start": "2025-09-01",
+          "end": "2025-11-30",
+          "filed": "2026-12-17"
+        },
         "concept": "EarningsPerShareDiluted"
       },
       "prior": {
@@ -16332,8 +16342,8 @@
       "balanceSheet": {
         "debt": null,
         "cash": {
-          "millions": 8928,
-          "date": "2026-08-02"
+          "millions": 7211,
+          "date": "2026-11-01"
         }
       },
       "netIncome": 5027,
@@ -16341,26 +16351,16 @@
       "intangibleAmortization": 143,
       "eps": 18.5,
       "ttmEps": {
-        "value": 17.99,
-        "end": "2026-08-02",
+        "value": 17.95,
+        "end": "2026-11-01",
         "annual": {
-          "value": 18.5,
-          "start": "2024-10-28",
-          "end": "2025-11-02",
-          "filed": "2025-12-18"
-        },
-        "ytd": {
-          "value": 14.06,
+          "value": 17.95,
           "start": "2025-11-03",
-          "end": "2026-08-02",
-          "filed": "2026-08-27"
+          "end": "2026-11-01",
+          "filed": "2026-12-17"
         },
-        "priorYtd": {
-          "value": 14.57,
-          "start": "2024-10-28",
-          "end": "2025-07-27",
-          "filed": "2026-08-27"
-        },
+        "ytd": null,
+        "priorYtd": null,
         "concept": "EarningsPerShareDiluted"
       },
       "prior": {
@@ -16434,8 +16434,8 @@
       },
       "shareCounts": {
         "cover": {
-          "millions": 269.63,
-          "date": "2026-08-02"
+          "millions": 269.62,
+          "date": "2026-11-27"
         },
         "diluted": {
           "millions": 271.7,
@@ -25866,8 +25866,8 @@
           "date": "2026-05-31"
         },
         "cash": {
-          "millions": 433.1,
-          "date": "2026-08-30"
+          "millions": 556.7,
+          "date": "2026-11-29"
         }
       },
       "netIncome": -85,
@@ -25875,8 +25875,8 @@
       "intangibleAmortization": null,
       "eps": -0.16,
       "ttmEps": {
-        "value": -1.64,
-        "end": "2026-08-30",
+        "value": -0.85,
+        "end": "2026-11-29",
         "annual": {
           "value": -0.16,
           "start": "2025-05-26",
@@ -25884,16 +25884,16 @@
           "filed": "2026-07-01"
         },
         "ytd": {
-          "value": 0.74,
+          "value": 2.31,
           "start": "2026-06-01",
-          "end": "2026-08-30",
-          "filed": "2026-09-23"
+          "end": "2026-11-29",
+          "filed": "2026-12-17"
         },
         "priorYtd": {
-          "value": 2.22,
+          "value": 3,
           "start": "2025-05-26",
-          "end": "2025-08-24",
-          "filed": "2026-09-23"
+          "end": "2025-11-23",
+          "filed": "2026-12-17"
         },
         "concept": "EarningsPerShareDiluted"
       },
@@ -25968,8 +25968,8 @@
       },
       "shareCounts": {
         "cover": {
-          "millions": 534.69,
-          "date": "2026-09-16"
+          "millions": 534.89,
+          "date": "2026-12-10"
         },
         "diluted": {
           "millions": 537.7,
@@ -32394,7 +32394,7 @@
           "date": "2026-10-02"
         }
       },
-      "netIncome": 289.3,
+      "netIncome": 289,
       "netIncomeFiscalYear": "CY2025",
       "intangibleAmortization": 155.5,
       "eps": 2.38,
@@ -33568,12 +33568,12 @@
       "incomeTax": 213,
       "balanceSheet": {
         "debt": {
-          "millions": 2517,
-          "date": "2026-07-31"
+          "millions": 2509,
+          "date": "2026-10-31"
         },
         "cash": {
-          "millions": 2605,
-          "date": "2026-07-31"
+          "millions": 2916,
+          "date": "2026-10-31"
         }
       },
       "netIncome": 850,
@@ -33581,26 +33581,16 @@
       "intangibleAmortization": 137,
       "eps": 4.91,
       "ttmEps": {
-        "value": 7.28,
-        "end": "2026-07-31",
+        "value": 8.75,
+        "end": "2026-10-31",
         "annual": {
-          "value": 4.91,
-          "start": "2024-11-01",
-          "end": "2025-10-31",
-          "filed": "2025-12-17"
-        },
-        "ytd": {
-          "value": 5.93,
+          "value": 8.75,
           "start": "2025-11-01",
-          "end": "2026-07-31",
-          "filed": "2026-09-02"
+          "end": "2026-10-31",
+          "filed": "2026-12-17"
         },
-        "priorYtd": {
-          "value": 3.56,
-          "start": "2024-11-01",
-          "end": "2025-07-31",
-          "filed": "2026-09-02"
-        },
+        "ytd": null,
+        "priorYtd": null,
         "concept": "EarningsPerShareDiluted"
       },
       "prior": {
@@ -33674,8 +33664,8 @@
       },
       "shareCounts": {
         "cover": {
-          "millions": 170.24,
-          "date": "2026-08-27"
+          "millions": 170.36,
+          "date": "2026-12-10"
         },
         "diluted": {
           "millions": 173,
@@ -52379,12 +52369,12 @@
       "incomeTax": 56,
       "balanceSheet": {
         "debt": {
-          "millions": 10037.4,
-          "date": "2026-07-31"
+          "millions": 10029.1,
+          "date": "2026-10-31"
         },
         "cash": {
-          "millions": 3606.3,
-          "date": "2026-07-31"
+          "millions": 3597.9,
+          "date": "2026-10-31"
         }
       },
       "netIncome": 1332.2,
@@ -52392,26 +52382,16 @@
       "intangibleAmortization": 192.5,
       "eps": 8.04,
       "ttmEps": {
-        "value": 5.72,
-        "end": "2026-07-31",
+        "value": 4.11,
+        "end": "2026-10-31",
         "annual": {
-          "value": 8.04,
-          "start": "2024-11-01",
-          "end": "2025-10-31",
-          "filed": "2025-12-22"
-        },
-        "ytd": {
-          "value": 3.27,
+          "value": 4.11,
           "start": "2025-11-01",
-          "end": "2026-07-31",
-          "filed": "2026-08-26"
+          "end": "2026-10-31",
+          "filed": "2026-12-17"
         },
-        "priorYtd": {
-          "value": 5.59,
-          "start": "2024-11-01",
-          "end": "2025-07-31",
-          "filed": "2026-08-26"
-        },
+        "ytd": null,
+        "priorYtd": null,
         "concept": "EarningsPerShareDiluted"
       },
       "prior": {
@@ -52485,8 +52465,8 @@
       },
       "shareCounts": {
         "cover": {
-          "millions": 191.64,
-          "date": "2026-08-24"
+          "millions": 190.29,
+          "date": "2026-12-14"
         },
         "diluted": {
           "millions": 165.66,
