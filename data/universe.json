@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-19T00:53:35.401Z",
+  "asOf": "2026-12-22T02:53:35.112Z",
   "index": "S&P 500",
   "sources": {
     "constituents": "Wikipedia: List of S&P 500 companies",
@@ -18,12 +18,12 @@
       "incomeTax": 132,
       "balanceSheet": {
         "debt": {
-          "millions": 3645,
-          "date": "2026-07-31"
+          "millions": 3047,
+          "date": "2026-10-31"
         },
         "cash": {
-          "millions": 1758,
-          "date": "2026-07-31"
+          "millions": 1847,
+          "date": "2026-10-31"
         }
       },
       "netIncome": 1303,
@@ -31,26 +31,16 @@
       "intangibleAmortization": 105,
       "eps": 4.57,
       "ttmEps": {
-        "value": 5.07,
-        "end": "2026-07-31",
+        "value": 5.15,
+        "end": "2026-10-31",
         "annual": {
-          "value": 4.57,
-          "start": "2024-11-01",
-          "end": "2025-10-31",
-          "filed": "2025-12-22"
-        },
-        "ytd": {
-          "value": 3.55,
+          "value": 5.15,
           "start": "2025-11-01",
-          "end": "2026-07-31",
-          "filed": "2026-09-01"
+          "end": "2026-10-31",
+          "filed": "2026-12-21"
         },
-        "priorYtd": {
-          "value": 3.05,
-          "start": "2024-11-01",
-          "end": "2025-07-31",
-          "filed": "2026-09-01"
-        },
+        "ytd": null,
+        "priorYtd": null,
         "concept": "EarningsPerShareDiluted"
       },
       "prior": {
@@ -124,8 +114,8 @@
       },
       "shareCounts": {
         "cover": {
-          "millions": 281.93,
-          "date": "2026-08-26"
+          "millions": 281.52,
+          "date": "2026-12-10"
         },
         "diluted": {
           "millions": 285,
@@ -26387,7 +26377,7 @@
         "multiClass": false
       },
       "profile": {
-        "exchange": "NYSE",
+        "exchange": "NASDAQ",
         "wikiTitle": "General Motors",
         "subIndustry": "Automobile Manufacturers",
         "headquarters": "Detroit, Michigan",
@@ -28445,7 +28435,7 @@
         "multiClass": false
       },
       "profile": {
-        "exchange": "NYSE",
+        "exchange": "NASDAQ",
         "wikiTitle": "Hilton Worldwide",
         "subIndustry": "Hotels, Resorts & Cruise Lines",
         "headquarters": "Tysons Corner, Virginia",
