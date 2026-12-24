@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-23T01:37:22.544Z",
+  "asOf": "2026-12-24T01:44:13.959Z",
   "index": "S&P 500",
   "sources": {
     "constituents": "Wikipedia: List of S&P 500 companies",
@@ -5120,141 +5120,6 @@
         "headquarters": "Schaffhausen, Switzerland",
         "founded": "1994",
         "description": "Aptiv PLC is a supplier of automotive technology and components. It is organized in Jersey and is a resident of Schaffhausen, Switzerland, for tax purposes."
-      }
-    },
-    {
-      "ticker": "ARE",
-      "name": "Alexandria Real Estate Equities",
-      "sector": "Real Estate",
-      "cik": 1035443,
-      "revenue": 3026.6,
-      "operatingProfit": null,
-      "pretaxIncome": null,
-      "incomeTax": null,
-      "balanceSheet": {
-        "debt": {
-          "millions": 12897,
-          "date": "2026-09-30"
-        },
-        "cash": {
-          "millions": 508.9,
-          "date": "2026-09-30"
-        }
-      },
-      "netIncome": -1429.6,
-      "netIncomeFiscalYear": "CY2025",
-      "intangibleAmortization": null,
-      "eps": -8.44,
-      "ttmEps": {
-        "value": -8.41,
-        "end": "2026-09-30",
-        "annual": {
-          "value": -8.44,
-          "start": "2025-01-01",
-          "end": "2025-12-31",
-          "filed": "2026-01-26"
-        },
-        "ytd": {
-          "value": -2.06,
-          "start": "2026-01-01",
-          "end": "2026-09-30",
-          "filed": "2026-10-26"
-        },
-        "priorYtd": {
-          "value": -2.09,
-          "start": "2025-01-01",
-          "end": "2025-09-30",
-          "filed": "2026-10-26"
-        },
-        "concept": "EarningsPerShareDiluted"
-      },
-      "prior": {
-        "revenue": 3116.4,
-        "eps": 1.8,
-        "revenueFiscalYear": "CY2024",
-        "epsFiscalYear": "CY2024"
-      },
-      "fiscalYear": "CY2025",
-      "history": {
-        "revenue": [
-          {
-            "period": "CY2025",
-            "value": 3026.6
-          },
-          {
-            "period": "CY2024",
-            "value": 3116.4
-          },
-          {
-            "period": "CY2023",
-            "value": 2885.7
-          },
-          {
-            "period": "CY2022",
-            "value": 2589
-          },
-          {
-            "period": "CY2021",
-            "value": 2114.2
-          },
-          {
-            "period": "CY2020",
-            "value": 1885.6
-          },
-          {
-            "period": "CY2019",
-            "value": 1531.3
-          }
-        ],
-        "eps": [
-          {
-            "period": "CY2025",
-            "value": -8.44
-          },
-          {
-            "period": "CY2024",
-            "value": 1.8
-          },
-          {
-            "period": "CY2023",
-            "value": 0.54
-          },
-          {
-            "period": "CY2022",
-            "value": 3.18
-          },
-          {
-            "period": "CY2021",
-            "value": 3.82
-          },
-          {
-            "period": "CY2020",
-            "value": 6.01
-          },
-          {
-            "period": "CY2019",
-            "value": 3.12
-          }
-        ]
-      },
-      "shareCounts": {
-        "cover": {
-          "millions": 174.16,
-          "date": "2026-10-15"
-        },
-        "diluted": {
-          "millions": 170.31,
-          "period": "CY2025"
-        },
-        "multiClass": false
-      },
-      "profile": {
-        "exchange": "NYSE",
-        "wikiTitle": "Alexandria Real Estate Equities",
-        "subIndustry": "Office REITs",
-        "headquarters": "Pasadena, California",
-        "founded": "1994",
-        "description": "Alexandria Real Estate Equities, Inc. is a real estate investment trust based in Pasadena, California that invests in office buildings and laboratories leased to tenants in the life science and technology industries. Properties are generally located near universities to attract tenants."
       }
     },
     {
@@ -35915,6 +35780,141 @@
       }
     },
     {
+      "ticker": "LNG",
+      "name": "Cheniere Energy",
+      "sector": "Energy",
+      "cik": 3570,
+      "revenue": 19976,
+      "operatingProfit": 9112,
+      "pretaxIncome": 8282,
+      "incomeTax": 1488,
+      "balanceSheet": {
+        "debt": {
+          "millions": 22582,
+          "date": "2026-09-30"
+        },
+        "cash": {
+          "millions": 1663,
+          "date": "2026-09-30"
+        }
+      },
+      "netIncome": 6794,
+      "netIncomeFiscalYear": "CY2025",
+      "intangibleAmortization": null,
+      "eps": 24.13,
+      "ttmEps": {
+        "value": 14.05,
+        "end": "2026-09-30",
+        "annual": {
+          "value": 24.13,
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "filed": "2026-02-26"
+        },
+        "ytd": {
+          "value": 3.51,
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "filed": "2026-10-29"
+        },
+        "priorYtd": {
+          "value": 13.59,
+          "start": "2025-01-01",
+          "end": "2025-09-30",
+          "filed": "2026-10-29"
+        },
+        "concept": "EarningsPerShareDiluted"
+      },
+      "prior": {
+        "revenue": 15703,
+        "eps": 14.2,
+        "revenueFiscalYear": "CY2024",
+        "epsFiscalYear": "CY2024"
+      },
+      "fiscalYear": "CY2025",
+      "history": {
+        "revenue": [
+          {
+            "period": "CY2025",
+            "value": 19976
+          },
+          {
+            "period": "CY2024",
+            "value": 15703
+          },
+          {
+            "period": "CY2023",
+            "value": 20394
+          },
+          {
+            "period": "CY2022",
+            "value": 33428
+          },
+          {
+            "period": "CY2021",
+            "value": 15864
+          },
+          {
+            "period": "CY2020",
+            "value": 9358
+          },
+          {
+            "period": "CY2019",
+            "value": 9730
+          }
+        ],
+        "eps": [
+          {
+            "period": "CY2025",
+            "value": 24.13
+          },
+          {
+            "period": "CY2024",
+            "value": 14.2
+          },
+          {
+            "period": "CY2023",
+            "value": 40.72
+          },
+          {
+            "period": "CY2022",
+            "value": 5.64
+          },
+          {
+            "period": "CY2021",
+            "value": -9.25
+          },
+          {
+            "period": "CY2020",
+            "value": -0.34
+          },
+          {
+            "period": "CY2019",
+            "value": 2.51
+          }
+        ]
+      },
+      "shareCounts": {
+        "cover": {
+          "millions": 204.2,
+          "date": "2026-10-23"
+        },
+        "diluted": {
+          "millions": 220.3,
+          "period": "CY2025"
+        },
+        "multiClass": false
+      },
+      "profile": {
+        "exchange": "NYSE",
+        "wikiTitle": "Cheniere Energy",
+        "subIndustry": "Oil & Gas Storage & Transportation",
+        "headquarters": "Houston, Texas",
+        "founded": "1996",
+        "description": "Cheniere Energy, Inc. is an American liquefied natural gas (LNG) company headquartered in Houston, Texas."
+      }
+    },
+    {
       "ticker": "LNT",
       "name": "Alliant Energy",
       "sector": "Utilities",
@@ -39251,138 +39251,6 @@
         "headquarters": "Richmond, Virginia",
         "founded": "1985",
         "description": "Altria Group, Inc. is an American corporation and one of the world's largest producers and marketers of tobacco, cigarettes, and medical products in the treatment of illnesses caused by tobacco. It operates worldwide and is headquartered in the city of Richmond, Virginia."
-      }
-    },
-    {
-      "ticker": "MOS",
-      "name": "The Mosaic Company",
-      "sector": "Materials",
-      "cik": 1285785,
-      "revenue": 12052.4,
-      "operatingProfit": 821.5,
-      "pretaxIncome": 1212.9,
-      "incomeTax": 639.8,
-      "balanceSheet": {
-        "debt": null,
-        "cash": {
-          "millions": 272.6,
-          "date": "2026-09-30"
-        }
-      },
-      "netIncome": 541,
-      "netIncomeFiscalYear": "CY2025",
-      "intangibleAmortization": 27.8,
-      "eps": 1.7,
-      "ttmEps": {
-        "value": -3.53,
-        "end": "2026-09-30",
-        "annual": {
-          "value": 1.7,
-          "start": "2025-01-01",
-          "end": "2025-12-31",
-          "filed": "2026-02-27"
-        },
-        "ytd": {
-          "value": -1.9,
-          "start": "2026-01-01",
-          "end": "2026-09-30",
-          "filed": "2026-11-04"
-        },
-        "priorYtd": {
-          "value": 3.33,
-          "start": "2025-01-01",
-          "end": "2025-09-30",
-          "filed": "2026-11-04"
-        },
-        "concept": "EarningsPerShareDiluted"
-      },
-      "prior": {
-        "revenue": 11122.8,
-        "eps": 0.55,
-        "revenueFiscalYear": "CY2024",
-        "epsFiscalYear": "CY2024"
-      },
-      "fiscalYear": "CY2025",
-      "history": {
-        "revenue": [
-          {
-            "period": "CY2025",
-            "value": 12052.4
-          },
-          {
-            "period": "CY2024",
-            "value": 11122.8
-          },
-          {
-            "period": "CY2023",
-            "value": 13696.1
-          },
-          {
-            "period": "CY2022",
-            "value": 19125.2
-          },
-          {
-            "period": "CY2021",
-            "value": 12357.4
-          },
-          {
-            "period": "CY2020",
-            "value": 8681.7
-          },
-          {
-            "period": "CY2019",
-            "value": 8906.3
-          }
-        ],
-        "eps": [
-          {
-            "period": "CY2025",
-            "value": 1.7
-          },
-          {
-            "period": "CY2024",
-            "value": 0.55
-          },
-          {
-            "period": "CY2023",
-            "value": 3.5
-          },
-          {
-            "period": "CY2022",
-            "value": 10.06
-          },
-          {
-            "period": "CY2021",
-            "value": 4.27
-          },
-          {
-            "period": "CY2020",
-            "value": 1.75
-          },
-          {
-            "period": "CY2019",
-            "value": -2.78
-          }
-        ]
-      },
-      "shareCounts": {
-        "cover": {
-          "millions": 317.9,
-          "date": "2026-10-30"
-        },
-        "diluted": {
-          "millions": 318.9,
-          "period": "CY2025"
-        },
-        "multiClass": false
-      },
-      "profile": {
-        "exchange": "NYSE",
-        "wikiTitle": "The Mosaic Company",
-        "subIndustry": "Fertilizers & Agricultural Chemicals",
-        "headquarters": "Tampa, Florida",
-        "founded": "2004 (1865 / 1909)",
-        "description": "The Mosaic Company is an American chemical company based in Tampa, Florida, which mines phosphate and potash and collects urea used for fertilizer, through various international distribution networks and Mosaic Fertilizantes. It is the largest U.S. producer of potash and phosphate fertilizers."
       }
     },
     {
@@ -50136,6 +50004,126 @@
         "headquarters": "San Diego, California",
         "founded": "1989",
         "description": "Resmed Inc. is a medical equipment company based in San Diego, California, and founded in Australia. It primarily provides cloud-connectable medical devices for the treatment of sleep apnea, chronic obstructive pulmonary disease (COPD), and other respiratory conditions."
+      }
+    },
+    {
+      "ticker": "ROIV",
+      "name": "Roivant Sciences",
+      "sector": "Health Care",
+      "cik": 1635088,
+      "revenue": 8.3,
+      "operatingProfit": -515.1,
+      "pretaxIncome": -264.6,
+      "incomeTax": 133.3,
+      "balanceSheet": {
+        "debt": null,
+        "cash": {
+          "millions": 1642.3,
+          "date": "2026-09-30"
+        }
+      },
+      "netIncome": -299.8,
+      "netIncomeFiscalYear": "CY2025",
+      "intangibleAmortization": null,
+      "eps": -0.54,
+      "ttmEps": {
+        "value": -0.58,
+        "end": "2026-09-30",
+        "annual": {
+          "value": -0.54,
+          "start": "2025-04-01",
+          "end": "2026-03-31",
+          "filed": "2026-05-20"
+        },
+        "ytd": {
+          "value": -0.53,
+          "start": "2026-04-01",
+          "end": "2026-09-30",
+          "filed": "2026-11-09"
+        },
+        "priorYtd": {
+          "value": -0.49,
+          "start": "2025-04-01",
+          "end": "2025-09-30",
+          "filed": "2026-11-09"
+        },
+        "concept": "EarningsPerShareDiluted"
+      },
+      "prior": {
+        "revenue": 29.1,
+        "eps": -0.24,
+        "revenueFiscalYear": "CY2024",
+        "epsFiscalYear": "CY2024"
+      },
+      "fiscalYear": "CY2025",
+      "history": {
+        "revenue": [
+          {
+            "period": "CY2025",
+            "value": 8.3
+          },
+          {
+            "period": "CY2024",
+            "value": 29.1
+          },
+          {
+            "period": "CY2023",
+            "value": 32.7
+          },
+          {
+            "period": "CY2022",
+            "value": 31.5
+          },
+          {
+            "period": "CY2021",
+            "value": 55.3
+          },
+          {
+            "period": "CY2020",
+            "value": 23.8
+          }
+        ],
+        "eps": [
+          {
+            "period": "CY2025",
+            "value": -0.54
+          },
+          {
+            "period": "CY2024",
+            "value": -0.24
+          },
+          {
+            "period": "CY2023",
+            "value": 5.23
+          },
+          {
+            "period": "CY2022",
+            "value": -1.42
+          },
+          {
+            "period": "CY2021",
+            "value": -1.26
+          }
+        ]
+      },
+      "shareCounts": {
+        "cover": {
+          "millions": 724.56,
+          "date": "2026-11-03"
+        },
+        "diluted": {
+          "millions": 693.86,
+          "period": "CY2025"
+        },
+        "multiClass": false
+      },
+      "profile": {
+        "exchange": "NASDAQ",
+        "wikiTitle": "Roivant Sciences",
+        "subIndustry": "Biotechnology",
+        "headquarters": "New York City, New York",
+        "founded": "2014",
+        "description": "Roivant Sciences Ltd. is an American multinational healthcare company focused on applying technology to drug development and building subsidiary life sciences and health technology companies. It was founded in 2014 by Vivek Ramaswamy and is currently headed by CEO Matt Gline."
       }
     },
     {
