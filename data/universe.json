@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-30T02:06:48.421Z",
+  "asOf": "2026-12-31T01:55:21.507Z",
   "index": "S&P 500",
   "sources": {
     "constituents": "Wikipedia: List of S&P 500 companies",
@@ -41914,8 +41914,8 @@
           "date": "2026-05-31"
         },
         "cash": {
-          "millions": 6903,
-          "date": "2026-08-31"
+          "millions": 5623,
+          "date": "2026-11-30"
         }
       },
       "netIncome": 3108,
@@ -41923,8 +41923,8 @@
       "intangibleAmortization": null,
       "eps": 2.1,
       "ttmEps": {
-        "value": 2.09,
-        "end": "2026-08-31",
+        "value": 1.91,
+        "end": "2026-11-30",
         "annual": {
           "value": 2.1,
           "start": "2025-06-01",
@@ -41932,16 +41932,16 @@
           "filed": "2026-07-15"
         },
         "ytd": {
-          "value": 0.48,
+          "value": 0.84,
           "start": "2026-06-01",
-          "end": "2026-08-31",
-          "filed": "2026-10-02"
+          "end": "2026-11-30",
+          "filed": "2026-12-30"
         },
         "priorYtd": {
-          "value": 0.49,
+          "value": 1.03,
           "start": "2025-06-01",
-          "end": "2025-08-31",
-          "filed": "2026-10-02"
+          "end": "2025-11-30",
+          "filed": "2026-12-30"
         },
         "concept": "EarningsPerShareDiluted"
       },
